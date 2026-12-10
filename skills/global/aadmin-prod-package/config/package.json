@@ -1,0 +1,13 @@
+{
+  "repo": {
+    "root": "D:\\code\\xiangsu-vr-admin",
+    "buildScript": "build:prod",
+    "distDir": "dist"
+  },
+  "package": {
+    "prefix": "aadmin-prod",
+    "dateFormat": "MMdd_HHmm",
+    "outDir": "dist",
+    "outDirNote": "相对路径按项目根解析；默认就是 项目/dist，构建时会被一起清空"
+  }
+}

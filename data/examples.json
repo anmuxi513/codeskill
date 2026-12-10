@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "skills": {
+    "apple-design": {
+      "title": "效果示例：4 组界面",
+      "intro": "设置、登录、信息流、玻璃叠层四组界面效果，按 390 × 844 手机尺寸展示，点开可看完整页面。",
+      "gallery": "examples/apple-design/",
+      "items": [
+        {
+          "title": "设置页",
+          "desc": "浅色设置 · 彩色图标 · 分组开关",
+          "href": "examples/apple-design/settings.html",
+          "thumb": "examples/apple-design/thumbs/settings.png"
+        },
+        {
+          "title": "登录页",
+          "desc": "深紫渐变 · 品牌标识 · 键盘状态",
+          "href": "examples/apple-design/signin.html",
+          "thumb": "examples/apple-design/thumbs/signin.png"
+        },
+        {
+          "title": "信息流",
+          "desc": "深色信息流 · 图片卡 · 横向筛选",
+          "href": "examples/apple-design/feed.html",
+          "thumb": "examples/apple-design/thumbs/feed.png"
+        },
+        {
+          "title": "玻璃叠层",
+          "desc": "Liquid Glass · 数据卡 · 确认弹层",
+          "href": "examples/apple-design/glass.html",
+          "thumb": "examples/apple-design/thumbs/glass.png"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2149 @@
+{
+  "version": 1,
+  "copies": {
+    "3dviz-pro-max": {
+      "title": "3D 场景专家",
+      "blurb": "一句话变出能转、能动的三维场景，网页里的 3D 效果也能直接生成。"
+    },
+    "aadmin-prod-package": {
+      "title": "A 端生产包",
+      "blurb": "把 A 端后台打成和现有包结构一致的生产 zip，放回 dist 并自动定位，直接拖走交付。"
+    },
+    "amap": {
+      "title": "高德地图接入",
+      "blurb": "按项目三层结构接高德地图：初始化、单例缓存、点聚合、GeoJSON 和 Loca 2.0 都有现成做法。"
+    },
+    "amap-trail": {
+      "title": "地图轨迹粒子流",
+      "blurb": "在高德地图上做单向车道粒子拖尾动画，速度和相位各自错开，不用箭头也能看出流向。"
+    },
+    "apple-design": {
+      "title": "苹果设计规范",
+      "blurb": "照着苹果 HIG 审界面：可访问性、字体、配色、布局、导航、深色模式和 Liquid Glass 逐项对照。"
+    },
+    "archify": {
+      "title": "架构图生成器",
+      "blurb": "架构、时序、数据流、ERD 都能画成可交互 HTML，也能按仓库证据生成代码架构图。"
+    },
+    "architecture-patterns": {
+      "title": "后端架构顾问",
+      "blurb": "服务越写越乱时，帮你把代码分层理清，改一处不带塌一整片。"
+    },
+    "architecture-scan": {
+      "title": "架构体检",
+      "blurb": "大版本或连续改动后做结构体检：圈范围、找深模块问题、出候选清单再逐项确认。"
+    },
+    "badmin-prod-package": {
+      "title": "车路生产包",
+      "blurb": "车路协同后台的生产包：先合并 release 并推送，再构建打包到 dist，自动选中压缩包。"
+    },
+    "banner-design": {
+      "title": "Banner 设计",
+      "blurb": "按平台尺寸和投放场景出多套 Banner 方案，AI 配图加 HTML 排版，直接导出成品图。"
+    },
+    "brainstorming": {
+      "title": "动手前先问清楚",
+      "blurb": "接到需求先陪你确认目标、边界和方案，别做完才发现方向错了。"
+    },
+    "brand": {
+      "title": "品牌一致性",
+      "blurb": "管品牌语气、视觉识别、素材和规范，出营销物料前先对齐，避免每个页面一个味。"
+    },
+    "build-prod-package": {
+      "title": "一键打生产包",
+      "blurb": "说句「生产包」，自动构建、校验接口、压成 zip 并弹到文件夹。"
+    },
+    "computer-use": {
+      "title": "替你操作电脑",
+      "blurb": "截图看屏幕、点鼠标、敲键盘，帮你点按钮、填表、走完整界面流程。"
+    },
+    "craft-anything": {
+      "title": "成品软件拆解",
+      "blurb": "用 MCP 工具逆向分析已发布的程序、App、固件或前端包，结论带证据，过程留调研记录。"
+    },
+    "create-statusline": {
+      "title": "终端状态栏",
+      "blurb": "给 Codex CLI 做一个自定义 MCP 状态栏，把模型、目录、用量等信息显示在终端底部。"
+    },
+    "data-viz": {
+      "title": "养护图表规范",
+      "blurb": "养护项目的图表和三维大屏怎么画：ECharts 选型、配色坐标轴口径、大屏改版和卡顿排查。"
+    },
+    "db-optimizer": {
+      "title": "数据库调优",
+      "blurb": "PostgreSQL 和 Qdrant 的慢查询、索引、执行计划、表结构与安全迁移，一条条给出可执行改法。"
+    },
+    "deploy-hydro-service": {
+      "title": "水利平台上线",
+      "blurb": "连生产服务器，按改动自动判断发前端、后端还是全发，失败自动回滚。"
+    },
+    "deploy-test-env": {
+      "title": "测试环境发版",
+      "blurb": "构建前端、备份旧目录、上传替换、HTTP 校验，出问题自动回滚。"
+    },
+    "deploy-test-saas-patrol": {
+      "title": "SaaS 前端发版",
+      "blurb": "部署测试环境或打生产 zip，全自动带校验和回滚，两种交付一键盘。"
+    },
+    "design": {
+      "title": "设计全能包",
+      "blurb": "从 Logo、VI、图标、Banner 到 PPT 和社交图，一套技能覆盖常见品牌与视觉交付。"
+    },
+    "design-system": {
+      "title": "设计系统与 Token",
+      "blurb": "三层 token、组件规范、间距字号和成套幻灯片，让多页面视觉保持一致不跑偏。"
+    },
+    "design-workflow": {
+      "title": "设计工作流",
+      "blurb": "从需求到交付走完整设计流程，默认套 Element Plus 体系，可出可运行代码或 Figma 稿。"
+    },
+    "diagnose-windows-sandbox-acl": {
+      "title": "权限问题排查",
+      "blurb": "Windows 上文件莫名读写不了时，查清是哪层权限挡路并当场修好。"
+    },
+    "diagnosing-superpowers": {
+      "title": "复盘 AI 翻车",
+      "blurb": "会话跑歪、重复劳动、太贵太慢，用它查清到底哪一步出的问题。"
+    },
+    "diagram-design": {
+      "title": "图表设计",
+      "blurb": "54 种架构、流程、时序和图表，输出自包含 HTML/SVG，自带编辑感设计系统，支持 draw.io / Mermaid 导入。"
+    },
+    "dispatching-parallel-agents": {
+      "title": "任务并行分发",
+      "blurb": "几件互不依赖的活，同时派给多个 AI 一起做，直接省掉等待时间。"
+    },
+    "e2e-testing": {
+      "title": "端到端测试",
+      "blurb": "给登录、增删改查、关键流程写自动化测试，改完代码敢上线。"
+    },
+    "executing-plans": {
+      "title": "照着计划落地",
+      "blurb": "方案定了之后，一步步改代码、跑测试，不在中途跑偏。"
+    },
+    "file-placement-rules": {
+      "title": "文件归位",
+      "blurb": "新建、移动文件前先按目录职责和命名规则判断归属，别把工作区根目录堆乱。"
+    },
+    "find-skills": {
+      "title": "全网找技能",
+      "blurb": "想要某种能力，先在 skills.sh、ClawHub、GitHub 三处搜，比安装量挑靠谱的。"
+    },
+    "findskills": {
+      "title": "ClawHub 搜索",
+      "blurb": "中文关键词也能搜，快速看看 ClawHub 上有没有现成的技能。"
+    },
+    "finishing-a-development-branch": {
+      "title": "收尾合分支",
+      "blurb": "功能做完后怎么合并、怎么清理，给一套不翻车的收尾流程。"
+    },
+    "frontend-design": {
+      "title": "前端视觉方向",
+      "blurb": "不想做出模板味界面时，帮你定字体、配色和布局的整体调性。"
+    },
+    "gis-3d-scene": {
+      "title": "三维场景排障",
+      "blurb": "地形高程、模型悬空、点云卡顿、光照和相机视角出问题时，按这份清单定位三维大屏。"
+    },
+    "gis-qa": {
+      "title": "上线前验收",
+      "blurb": "上线前跑一遍回归、数据一致性、多租户隔离、造价口径和大屏渲染，逐项给结论。"
+    },
+    "git-auto-sync": {
+      "title": "自动同步代码",
+      "blurb": "说一句提交、拉取或推送，直接执行不再反问；遇到冲突才停下来说明。"
+    },
+    "imagegen": {
+      "title": "AI 出图",
+      "blurb": "需要照片、插画、纹理、贴图或透明底素材时，用 AI 生成或改图，直接产出位图资产。"
+    },
+    "liquid-glass-design": {
+      "title": "液态玻璃设计",
+      "blurb": "苹果 iOS 26 的玻璃材质规范：模糊、反射、边缘高光与形变，做毛玻璃界面照着它调。"
+    },
+    "office": {
+      "title": "Office 总开关",
+      "blurb": "Word、Excel、PPT、PDF 的读写与转换入口，先开它再动文件。"
+    },
+    "office-docx": {
+      "title": "写 Word",
+      "blurb": "批量生成合同、报告、说明书，也能改现有文档的样式和结构。"
+    },
+    "office-pptx": {
+      "title": "做 PPT",
+      "blurb": "按主题成套生成幻灯片，套版式、插图表，也能读现有 PPT 提炼要点。"
+    },
+    "office-xlsx": {
+      "title": "做 Excel",
+      "blurb": "生成报表、写公式并重算校验，交付表格不用手搓。"
+    },
+    "openai-docs": {
+      "title": "Codex 使用手册",
+      "blurb": "Codex / ChatGPT 的功能、配置、权限、缓存和排障问题，先查这份官方口径再回答。"
+    },
+    "planning-with-files-zh": {
+      "title": "长任务记文件",
+      "blurb": "大工程拆成计划、发现、进度三份文件，换会话也不丢上下文。"
+    },
+    "prompt-engineer": {
+      "title": "提示词调优",
+      "blurb": "模型不按格式、效果不稳或要加示例时，改 system prompt 并做回归验证，别乱调参数。"
+    },
+    "rag-pipeline": {
+      "title": "检索链路",
+      "blurb": "召回不准、答非所问、切块和向量化要改、知识库要重建时，按 RAG 链路逐段排查。"
+    },
+    "receiving-code-review": {
+      "title": "接住评审意见",
+      "blurb": "别人挑出问题时先判断对不对再改，不盲从也不硬扛。"
+    },
+    "requesting-code-review": {
+      "title": "发起代码评审",
+      "blurb": "干完活先自己请一轮评审，把低级问题挡在提交之前。"
+    },
+    "review-agent": {
+      "title": "只读代码评审",
+      "blurb": "对未提交改动、分支 diff 或某个提交做只读评审，按严重程度列出所有可执行问题。"
+    },
+    "saas-charts": {
+      "title": "SaaS 图表封装",
+      "blurb": "用项目统一的 ECharts 工厂和主题色画折线、柱状、饼图、热力和雷达，不另起一套。"
+    },
+    "saas-components": {
+      "title": "SaaS 组件规范",
+      "blurb": "新增表单、表格、弹窗、菜单或标签时，按 ComponentOverview 的现成模式接 Element Plus。"
+    },
+    "saas-design-spec": {
+      "title": "SaaS 设计规范",
+      "blurb": "新页面必须套 DesignSpec 的 token、App shell、主题切换和骨架，颜色间距圆角都别自创。"
+    },
+    "shadcn-ui": {
+      "title": "shadcn 组件库",
+      "blurb": "用 shadcn/ui 快速搭界面，找组件、改主题、从旧代码迁移都有谱。"
+    },
+    "skill-creator": {
+      "title": "造新技能",
+      "blurb": "从零写一个技能，或优化已有技能的触发词，还能跑评测看效果。"
+    },
+    "skill-installer": {
+      "title": "技能安装器",
+      "blurb": "从精选列表或 GitHub 仓库把 Codex 技能装进本地目录，私有仓库也能指定路径。"
+    },
+    "slides": {
+      "title": "HTML 幻灯片",
+      "blurb": "用 HTML + Chart.js 做有设计感的演示稿，版式、文案公式和图表都能直接套。"
+    },
+    "subagent-driven-development": {
+      "title": "子任务拆给 AI",
+      "blurb": "一个方案拆成几块，分给多个 AI 平行执行，最后统一验收。"
+    },
+    "systematic-debugging": {
+      "title": "系统查 Bug",
+      "blurb": "遇到报错别乱试，按步骤定位根因再改，改完能解释为什么。"
+    },
+    "test-driven-development": {
+      "title": "先测试再写码",
+      "blurb": "先定预期行为再实现，修过的 bug 不会反复回潮。"
+    },
+    "tracer-tickets": {
+      "title": "方案拆票",
+      "blurb": "把方案或需求拆成能独立交付的垂直切片，标好阻塞关系，一张票只做一件事。"
+    },
+    "ui-prototype": {
+      "title": "快速原型",
+      "blurb": "定稿前先做一次性原型比方案、试交互，跑通逻辑再折回正式代码，避免白做。"
+    },
+    "ui-styling": {
+      "title": "shadcn 界面样式",
+      "blurb": "用 shadcn/ui + Tailwind 搭可访问界面：主题、暗色、响应式布局和 Canvas 视觉都能管。"
+    },
+    "ui-ux-pro-max": {
+      "title": "界面设计军师",
+      "blurb": "配色、字体、风格、图表、无障碍，做页面前先让它出一套设计方案。"
+    },
+    "using-git-worktrees": {
+      "title": "开分支不打架",
+      "blurb": "新任务单独开工作树，跟主分支互不干扰，随时能丢。"
+    },
+    "using-superpowers": {
+      "title": "技能总入口",
+      "blurb": "开会话先读它，按规范决定这一轮该用哪个技能。"
+    },
+    "verification-before-completion": {
+      "title": "做完先自证",
+      "blurb": "说「完成了」之前必须跑命令拿到证据，不靠感觉。"
+    },
+    "web-design-guidelines": {
+      "title": "网页规范体检",
+      "blurb": "按 Web 界面规范体检 UI，查无障碍、可用性和常见坏味道。"
+    },
+    "web-gis": {
+      "title": "Web 地图大屏",
+      "blurb": "地图白屏、图层不生效、病害点画错或大屏卡顿时，改引擎桥接、坐标换算和渲染性能。"
+    },
+    "writing-plans": {
+      "title": "写实施方案",
+      "blurb": "动手前把步骤、验收标准、风险写成计划，照着做不返工。"
+    },
+    "writing-skills": {
+      "title": "写技能文档",
+      "blurb": "写或改 SKILL.md，让它能被正确触发、内容还不啰嗦。"
+    },
+    "paseo": {
+      "title": "Paseo 主机管理",
+      "blurb": "通过 MCP 或 CLI 管理 Paseo 的主机、项目、工作区、定时任务和心跳。"
+    },
+    "paseo-advisor": {
+      "title": "顾问模式",
+      "blurb": "临时拉一个高推理 agent 当顾问，对当前任务给第二意见，不接管工作。"
+    },
+    "paseo-committee": {
+      "title": "委员会复盘",
+      "blurb": "组两个高推理 agent 做根因分析并出方案，适合卡住、打转或难规划时用。"
+    },
+    "paseo-handoff": {
+      "title": "任务交接",
+      "blurb": "把当前任务连同完整上下文交给另一个 agent 继续做。"
+    },
+    "paseo-help": {
+      "title": "Paseo 帮助",
+      "blurb": "解答 Paseo 的安装配置、连接、工作区和排障问题。"
+    },
+    "paseo-plugin": {
+      "title": "Paseo 插件开发",
+      "blurb": "创建、调试、安装和发布 Paseo 插件，覆盖界面扩展、主题和 SDK 调用。"
+    },
+    "saas-map3d": {
+      "title": "SaaS 三维地图规范",
+      "blurb": "Cesium 三维地图在框架/Elements Plus 项目里的可复用接入标准，覆盖 3D Tiles 与场景组件。"
+    },
+    "bevy-ecs": {
+      "title": "Bevy ECS 开发",
+      "blurb": "用 Rust 写 Bevy 0.20 游戏：组件、查询与命令、系统调度和状态机，含无头测试。"
+    },
+    "defold-core": {
+      "title": "Defold 开发",
+      "blurb": "用 Lua 做 Defold 1.14 游戏：集合、消息传递、工厂和代理，排查脚本报错。"
+    },
+    "ebitengine-game": {
+      "title": "Ebitengine 2D 游戏",
+      "blurb": "用 Go 写 2D 游戏：主循环、输入、像素缩放、音频和桌面/Web 打包。"
+    },
+    "godot-2d-movement": {
+      "title": "Godot 2D 移动",
+      "blurb": "Godot 4.7 角色移动：平台跳跃、俯视八方向、斜坡和单向平台。"
+    },
+    "godot-3d-essentials": {
+      "title": "Godot 3D 基础",
+      "blurb": "Godot 4.7 三维场景搭建：相机、灯光、环境、材质和网格地图。"
+    },
+    "godot-animation": {
+      "title": "Godot 动画",
+      "blurb": "AnimationPlayer、AnimationTree 状态机、补间动画，含无头状态测试。"
+    },
+    "godot-audio": {
+      "title": "Godot 音频",
+      "blurb": "音频总线、2D/3D 播放器、音量静音和循环导入，把游戏音效接起来。"
+    },
+    "godot-csharp": {
+      "title": "Godot C#",
+      "blurb": "在 Godot 4.7 里用 C# 写脚本：节点类、导出属性、信号和项目文件。"
+    },
+    "godot-export": {
+      "title": "Godot 导出模型",
+      "blurb": "从 Blender 导出 GLTF/GLB 给 Godot：缩放、材质、动画和碰撞体。"
+    },
+    "godot-gdscript": {
+      "title": "GDScript 语法",
+      "blurb": "Godot 4.7 的 GDScript 2.0：静态类型、导出变量、await 协程和 3.x 迁移。"
+    },
+    "godot-gdscript-headless-testing": {
+      "title": "Godot 无头测试",
+      "blurb": "用 godot --headless 跑 GDScript 测试，失败退出非零，可以直接接 CI。"
+    },
+    "godot-multiplayer": {
+      "title": "Godot 联机",
+      "blurb": "基于 ENet 的多人联机：RPC、生成与同步器，含双实例无头测试。"
+    },
+    "godot-nodes-scenes": {
+      "title": "Godot 场景树",
+      "blurb": "场景结构、实例化、autoload 和断链检查，排查节点找不到的问题。"
+    },
+    "godot-physics": {
+      "title": "Godot 物理",
+      "blurb": "2D/3D 物理体、碰撞层、射线检测和空间查询，做受击盒与穿透排查。"
+    },
+    "godot-resources": {
+      "title": "Godot 资源数据",
+      "blurb": "用自定义 Resource 做数据驱动：.tres 文件、共享引用和深拷贝。"
+    },
+    "godot-shaders": {
+      "title": "Godot 着色器",
+      "blurb": "着色语言语法与管线：2D/3D/粒子着色器、参数绑定和无头编译检查。"
+    },
+    "godot-signals-groups": {
+      "title": "Godot 信号与分组",
+      "blurb": "类型化信号、连接方式、事件总线和分组广播，解决重复触发问题。"
+    },
+    "godot-tilemap": {
+      "title": "Godot 瓦片地图",
+      "blurb": "TileMapLayer 与 TileSet：图集、地形自动拼接和运行时改格子。"
+    },
+    "godot-ui-control": {
+      "title": "Godot UI 控件",
+      "blurb": "Control 节点做菜单和 HUD：锚点、容器、主题和手柄焦点。"
+    },
+    "love2d-core": {
+      "title": "LÖVE 游戏开发",
+      "blurb": "用 Lua 写 LÖVE 11.x 游戏：主循环、配置、固定步长和像素级缩放。"
+    },
+    "performance-optimization": {
+      "title": "游戏性能优化",
+      "blurb": "定位帧率问题：先判断 CPU 还是 GPU 瓶颈，再按最大头优化绘制与 GC。"
+    },
+    "phaser-arcade-physics": {
+      "title": "Phaser 街机物理",
+      "blurb": "Phaser 4 的物理移动与碰撞：刚体、重力、碰撞组和子弹池。"
+    },
+    "phaser-core": {
+      "title": "Phaser 游戏框架",
+      "blurb": "Phaser 4（兼容 3.90）游戏搭建：场景生命周期、加载器和场景切换。"
+    },
+    "pixijs-rendering": {
+      "title": "PixiJS 渲染",
+      "blurb": "用 PixiJS v8 做 2D 浏览器游戏渲染：场景图、资源加载和指针拖拽。"
+    },
+    "pygame-core": {
+      "title": "pygame 游戏开发",
+      "blurb": "用 Python 写 2D 游戏：事件循环、精灵、Surface 和增量时间。"
+    },
+    "roblox-characters": {
+      "title": "Roblox 角色",
+      "blurb": "玩家角色生命周期：Humanoid、R6/R15 骨架、重生和工具挂载。"
+    },
+    "roblox-datastores": {
+      "title": "Roblox 存档",
+      "blurb": "DataStoreService 持久化：进入加载、离开保存、会话锁和数据排序。"
+    },
+    "roblox-luau": {
+      "title": "Roblox Luau 脚本",
+      "blurb": "Luau 语法与代码结构：服务、实例、脚本类型和 task 库。"
+    },
+    "roblox-networking": {
+      "title": "Roblox 联机防作弊",
+      "blurb": "客户端服务端通信：RemoteEvent 契约、服务端权威、限流和命中校验。"
+    },
+    "roblox-physics": {
+      "title": "Roblox 物理",
+      "blurb": "刚体装配、约束、碰撞组、射线检测和网络归属。"
+    },
+    "roblox-simulator-economy": {
+      "title": "Roblox 经营数值",
+      "blurb": "放置和模拟经营的经济曲线：升级成本、每秒收益、转生节奏和大数格式化。"
+    },
+    "roblox-studio-workflow": {
+      "title": "Roblox Studio 工作流",
+      "blurb": "安全修改现有 Roblox 场景或 Rojo 项目：找到真源并验证改动。"
+    },
+    "roblox-ui": {
+      "title": "Roblox 界面",
+      "blurb": "ScreenGui 与 UDim2 布局：自适应、列表布局、安全区和手柄选择。"
+    },
+    "router": {
+      "title": "游戏技能路由",
+      "blurb": "按引擎和需求把问题路由到对应技能：Godot、Unity、Unreal、Phaser 等。"
+    },
+    "shader-programming": {
+      "title": "着色器编程",
+      "blurb": "引擎无关的着色技巧：溶解、描边、菲涅尔边缘和后处理，GLSL/HLSL 对照。"
+    },
+    "threejs-gltf-loading": {
+      "title": "three.js 模型加载",
+      "blurb": "把 glTF/GLB 加载进 three.js：解码器、动画混合和跨动作渐隐。"
+    },
+    "threejs-materials-lighting": {
+      "title": "three.js 材质灯光",
+      "blurb": "three.js 场景打光：标准与物理材质、阴影、HDR 环境和色调映射。"
+    },
+    "threejs-scene-setup": {
+      "title": "three.js 场景搭建",
+      "blurb": "从零搭 three.js 场景：导入映射、相机、渲染循环和尺寸适配。"
+    },
+    "unity-animation": {
+      "title": "Unity 动画",
+      "blurb": "Unity 6.3 角色动画：状态机、混合树、Avatar 遮罩和根运动。"
+    },
+    "unity-build-pipeline": {
+      "title": "Unity 构建发布",
+      "blurb": "Unity 6.3 打包：Build Profile、IL2CPP、托管代码裁剪和寻址资源。"
+    },
+    "unity-build-size": {
+      "title": "Unity 包体瘦身",
+      "blurb": "找出并削减 Unity 构建体积：构建报告、贴图压缩和音频格式。"
+    },
+    "unity-csharp-scripting": {
+      "title": "Unity C# 脚本",
+      "blurb": "Unity 6.3 玩法脚本：生命周期、序列化、meta 规范和命令行测试。"
+    },
+    "unity-export": {
+      "title": "Unity 导出模型",
+      "blurb": "从 Blender 导出给 Unity：缩放、轴向、材质、骨骼和 LOD。"
+    },
+    "unity-input-system": {
+      "title": "Unity 输入系统",
+      "blurb": "Input System 包：inputactions 资源、动作映射、玩家输入和按键重绑定。"
+    },
+    "unity-navmesh": {
+      "title": "Unity 寻路",
+      "blurb": "AI Navigation 包：NavMesh 烘焙、代理、跳跃连接和运行时重烘焙。"
+    },
+    "unity-physics": {
+      "title": "Unity 物理",
+      "blurb": "3D/2D 刚体、力与速度、层碰撞矩阵和射线检测。"
+    },
+    "unity-scriptableobjects": {
+      "title": "Unity 数据资源",
+      "blurb": "用 ScriptableObject 做配置资产和事件通道，把数据与逻辑解耦。"
+    },
+    "unity-tilemap-2d": {
+      "title": "Unity 2D 瓦片地图",
+      "blurb": "Tile Palette 绘制、瓦片碰撞体与复合碰撞、规则瓦片。"
+    },
+    "unreal-behavior-trees": {
+      "title": "虚幻行为树",
+      "blurb": "UE5 NPC AI：行为树、黑板、EQS 环境查询和 StateTree。"
+    },
+    "unreal-blueprints": {
+      "title": "虚幻蓝图",
+      "blurb": "UE5 蓝图可视化脚本：蓝图类、事件图、接口和事件分发。"
+    },
+    "unreal-cpp-gameplay": {
+      "title": "虚幻 C++ 玩法",
+      "blurb": "UE5 C++ 代码：UCLASS 反射、游戏框架、GC 安全指针和构建配置。"
+    },
+    "unreal-enhanced-input": {
+      "title": "虚幻增强输入",
+      "blurb": "Enhanced Input：输入动作、映射上下文、触发事件和按键重绑定。"
+    },
+    "unreal-export": {
+      "title": "虚幻导出模型",
+      "blurb": "从 Blender 导出给虚幻：FBX 缩放、LOD、碰撞体和插槽。"
+    },
+    "unreal-niagara": {
+      "title": "虚幻 Niagara 特效",
+      "blurb": "Niagara 粒子系统：发射器、参数、代码生成和 GPU/CPU 模拟。"
+    },
+    "unreal-packaging": {
+      "title": "虚幻打包",
+      "blurb": "UE5 打包发布：Shipping 构建、烘焙、pak/IoStore 和 UAT 日志。"
+    },
+    "animation": {
+      "title": "Blender 游戏动画",
+      "blurb": "做游戏可用的动画：走路跑步、待机、战斗和机械动画，含约束与曲线编辑。"
+    },
+    "archviz": {
+      "title": "建筑可视化",
+      "blurb": "用 Blender 做室内外建筑表现：真实尺度、机位构图和 PBR 材质。"
+    },
+    "asset-optimization": {
+      "title": "资产性能优化",
+      "blurb": "检查并优化 Blender 资产：面数、拓扑、UV 效率、材质数量和命名规范。"
+    },
+    "blender-director": {
+      "title": "Blender 任务总控",
+      "blurb": "任何 Blender 任务的入口：规划生产流程、协调多个环节、对齐参考图。"
+    },
+    "blender-modeler": {
+      "title": "Blender 建模",
+      "blurb": "核心建模：编辑模式、修改器、集合管理、精确建模和场景整理。"
+    },
+    "camera-cinematography": {
+      "title": "影视机位",
+      "blurb": "Blender 电影级运镜：构图、镜头选择、相机动画和镜头语言。"
+    },
+    "cesiumjs-materials-shaders": {
+      "title": "CesiumJS 材质与后处理",
+      "blurb": "材质、Fabric JSON、基于图像的光照和后处理阶段管线。"
+    },
+    "character-archetypes": {
+      "title": "角色原型设定",
+      "blurb": "游戏角色原型的美术方向：种族、怪物、职业定位和体型语言。"
+    },
+    "character-artist": {
+      "title": "角色建模",
+      "blurb": "AAA 角色建模：人体解剖、风格化、面部拓扑、服装和头发。"
+    },
+    "cloth-sim": {
+      "title": "布料模拟",
+      "blurb": "服装大样、布料解算、固定组和烘焙到形态键或缓存。"
+    },
+    "compositing": {
+      "title": "后期合成",
+      "blurb": "Blender 合成器工作流：美颜层、渲染通道、调色、辉光和交付输出。"
+    },
+    "creature-artist": {
+      "title": "生物建模",
+      "blurb": "AAA 生物建模：奇幻生物、外星生物和怪物，兼顾解剖可信度与运动。"
+    },
+    "environment-artist": {
+      "title": "场景环境美术",
+      "blurb": "AAA 环境美术：模块化套件、建筑、地形、植被和场景构图。"
+    },
+    "export-pipeline": {
+      "title": "资产导出管线",
+      "blurb": "从 Blender 导出 FBX/GLTF/OBJ/USD/Alembic：缩放、轴心、法线和碰撞。"
+    },
+    "geometry-nodes": {
+      "title": "几何节点",
+      "blurb": "用几何节点做程序化建模：散布系统、植被、建筑、管线和可复用节点组。"
+    },
+    "hair-groom": {
+      "title": "毛发梳理",
+      "blurb": "Blender 毛发制作：曲线、粒子毛发、几何节点和游戏毛发卡片。"
+    },
+    "hard-surface": {
+      "title": "硬表面建模",
+      "blurb": "AAA 硬表面：科幻、工业、军事、载具、武器和机械道具。"
+    },
+    "lighting": {
+      "title": "灯光设计",
+      "blurb": "Blender 影视与游戏打光：三点布光、HDRI、恐怖氛围和体积光。"
+    },
+    "lod-pipeline": {
+      "title": "LOD 管线",
+      "blurb": "游戏网格的 LOD 生成、命名、屏幕尺寸目标和校验。"
+    },
+    "lookdev": {
+      "title": "材质外观开发",
+      "blurb": "材质、灯光、相机和截图对比的迭代循环，直到着色正确。"
+    },
+    "mascot-puppet-horror": {
+      "title": "吉祥物恐怖风",
+      "blurb": "把可爱的品牌吉祥物做歪：毛毡泡沫材质和诡异表演感。"
+    },
+    "materials": {
+      "title": "PBR 材质",
+      "blurb": "金属、木头、混凝土、布料、玻璃、污渍和锈迹的 PBR 与风格化材质。"
+    },
+    "procedural-modeling": {
+      "title": "程序化建模",
+      "blurb": "程序化生成岩石、建筑、植被、道路、地形、管线和科幻面板。"
+    },
+    "prop-artist": {
+      "title": "道具建模",
+      "blurb": "家具、工具、日用品和 kitbash 部件的道具建模，面向游戏可读性。"
+    },
+    "rendering": {
+      "title": "Blender 渲染",
+      "blurb": "Cycles 与 Eevee 渲染：采样、降噪、渲染通道、色彩管理和优化。"
+    },
+    "retopology": {
+      "title": "拓扑重建",
+      "blurb": "把雕刻模型重构成动画可用的低模：四边面为主、边线环和面流合理。"
+    },
+    "rigging": {
+      "title": "骨骼绑定",
+      "blurb": "Blender 生产级绑定：骨架、IK/FK、约束、权重、面部和机械绑定。"
+    },
+    "scene-assembly": {
+      "title": "场景组装",
+      "blurb": "大场景布局：集合、链接、覆盖和适合流式加载的组织方式。"
+    },
+    "sculpting": {
+      "title": "雕刻",
+      "blurb": "Blender 雕刻：Dyntopo、多分辨率、笔刷、褶皱和损伤细节。"
+    },
+    "set-dressing": {
+      "title": "场景陈设",
+      "blurb": "室内外场景陈设与环境叙事：道具密度、叙事集群和可读性。"
+    },
+    "texture-workflow": {
+      "title": "贴图工作流",
+      "blurb": "图集、AO/曲率/法线/粗糙度烘焙、贴花和贴图内存优化。"
+    },
+    "uv-workflow": {
+      "title": "UV 展开",
+      "blurb": "接缝布局、UV 排布、纹素密度、UDIM 和光照贴图 UV。"
+    },
+    "vegetation-artist": {
+      "title": "植被制作",
+      "blurb": "树木、植物、草片、冠层 LOD 和游戏友好的叶片图集。"
+    },
+    "vehicle-artist": {
+      "title": "载具建模",
+      "blurb": "汽车、卡车、飞行器、船只和机械的载具建模，比例与面板走线。"
+    },
+    "vfx-fx": {
+      "title": "Blender 特效",
+      "blurb": "影视与游戏特效：烟雾、火焰、粒子、拖尾和几何节点特效。"
+    },
+    "cesiumjs-3d-tiles": {
+      "title": "CesiumJS 3D Tiles",
+      "blurb": "加载与样式化 3D Tiles：压缩数据、CAD 风格 glTF 和元数据。"
+    },
+    "cesiumjs-camera": {
+      "title": "CesiumJS 相机",
+      "blurb": "相机控制：flyTo、lookAt、setView、屏幕空间控制器和组合控制器。"
+    },
+    "cesiumjs-core-utilities": {
+      "title": "CesiumJS 核心工具",
+      "blurb": "资源请求、颜色、事件、请求调度、错误处理和特性检测等基础工具。"
+    },
+    "cesiumjs-custom-shader": {
+      "title": "CesiumJS 自定义着色器",
+      "blurb": "编写顶点与片元着色器，接入要素 ID、元数据和模型材质。"
+    },
+    "cesiumjs-entities": {
+      "title": "CesiumJS 实体",
+      "blurb": "实体与数据源：GeoJSON、KML、CZML 加载和图形类型。"
+    },
+    "cesiumjs-imagery": {
+      "title": "CesiumJS 影像图层",
+      "blurb": "影像服务接入：WMS、WMTS、Bing、OSM、ArcGIS、Mapbox 和瓦片策略。"
+    },
+    "cesiumjs-interaction": {
+      "title": "CesiumJS 交互拾取",
+      "blurb": "屏幕事件处理、多键修饰、拾取与穿透拾取、悬停高亮。"
+    },
+    "cesiumjs-models-particles": {
+      "title": "CesiumJS 模型与粒子",
+      "blurb": "glTF 模型加载、压缩扩展、模型动画和粒子特效。"
+    },
+    "cesiumjs-primitives": {
+      "title": "CesiumJS 图元",
+      "blurb": "图元与几何：几何实例、外观、缓冲图元集合和标签广告牌。"
+    },
+    "cesiumjs-spatial-math": {
+      "title": "CesiumJS 空间数学",
+      "blurb": "坐标转换、矩阵、四元数、椭球、包围球和投影计算。"
+    },
+    "cesiumjs-terrain-environment": {
+      "title": "CesiumJS 地形环境",
+      "blurb": "地形与地球：地形采样、大气、天空、雾、光照和阴影。"
+    },
+    "cesiumjs-time-properties": {
+      "title": "CesiumJS 时间与属性",
+      "blurb": "时钟、时间区间、属性动画和路径模式，做动态数据展示。"
+    },
+    "cesiumjs-viewer-setup": {
+      "title": "CesiumJS 初始化",
+      "blurb": "Viewer 与组件初始化、Ion 令牌、场景配置、坐标模式和地理编码。"
+    },
+    "highway-3d-scene": {
+      "title": "高速公路三维场景",
+      "blurb": "做写实克制的高速公路三维场景，可输出到 Three.js、Cesium 或 Blender。"
+    },
+    "using-cesiumjs-skills": {
+      "title": "CesiumJS 技能导航",
+      "blurb": "CesiumJS 开发的入口：说明 14 个领域技能各管什么、怎么触发。"
+    },
+    "qa-review": {
+      "title": "资产验收",
+      "blurb": "Blender 资产的出货检查：视口截图、校验清单、命名审计和放行结论。"
+    },
+    "ai-behavior-trees-utility-ai": {
+      "title": "行为树与效用 AI",
+      "blurb": "引擎无关的 NPC AI 代码：黑板、反应式复合节点、装饰器和响应曲线评分。"
+    },
+    "audio-design": {
+      "title": "游戏音频设计",
+      "blurb": "总线布局、分贝音量、响度、对白压低音乐、自适应音乐和音效变化。"
+    },
+    "camera-systems": {
+      "title": "游戏相机系统",
+      "blurb": "2D 跟随、第三人称环绕、第一人称视角和分屏，含死区与前瞻。"
+    },
+    "card-game": {
+      "title": "卡牌游戏",
+      "blurb": "卡牌与构筑玩法设计：卡牌即数据、效果解释器、牌库区域和可复现洗牌。"
+    },
+    "collision-proxy": {
+      "title": "碰撞代理体",
+      "blurb": "游戏碰撞代理制作：UCX/UHX 命名、凸包、胶囊和简易碰撞网格。"
+    },
+    "create-game-assets": {
+      "title": "游戏美术资源",
+      "blurb": "规划、生成和校验一致的游戏美术：风格指南、精灵图、像素画和贴图。"
+    },
+    "dialogue-systems": {
+      "title": "对话系统",
+      "blurb": "分支对话：Ink、Yarn Spinner 或轻量 JSON 图运行器，含条件、变量和本地化。"
+    },
+    "fps-shooter": {
+      "title": "FPS 射击手感",
+      "blurb": "第一人称射击战斗设计：命中判定、击杀时间、伤害衰减和后坐力。"
+    },
+    "game-ai": {
+      "title": "游戏 AI",
+      "blurb": "敌人与 NPC AI 选型：状态机、行为树、效用或 GOAP，加感知、寻路和转向。"
+    },
+    "game-docs": {
+      "title": "游戏设计文档",
+      "blurb": "维护一页式 GDD 和功能短笔记，用链接检查保持文档与代码一致。"
+    },
+    "game-feel": {
+      "title": "手感打磨",
+      "blurb": "给已有机制加反馈：屏幕震动、命中停顿、缓动、挤压拉伸和击退。"
+    },
+    "game-jam": {
+      "title": "Game Jam 冲刺",
+      "blurb": "按截止日期规划和交付 Game Jam 作品：读规则、控范围、列删减清单。"
+    },
+    "game-ui-ux": {
+      "title": "游戏 UI 设计",
+      "blurb": "HUD 与菜单规则：锚点容器、缩放、安全区、手柄焦点和事件驱动。"
+    },
+    "genre-action-combat": {
+      "title": "动作游戏美术",
+      "blurb": "动作、砍杀、格斗类游戏可读的战斗空间与道具语言。"
+    },
+    "genre-card-party-idle": {
+      "title": "卡牌休闲美术",
+      "blurb": "卡牌、桌游、派对、放置和音游的表现空间美术方向。"
+    },
+    "genre-metroidvania-roguelike": {
+      "title": "银河城 Roguelike 美术",
+      "blurb": "银河战士恶魔城与 Roguelike 的场景美术：区域门禁、房间模块和可读道具。"
+    },
+    "genre-narrative-vn": {
+      "title": "叙事游戏美术",
+      "blurb": "视觉小说、互动电影、步行模拟和叙事驱动游戏的空间美术。"
+    },
+    "genre-open-world-sandbox": {
+      "title": "开放世界美术",
+      "blurb": "开放世界与沙盒游戏：区域地标、可行走尺度和探索道具。"
+    },
+    "genre-puzzle-platformer": {
+      "title": "解谜平台美术",
+      "blurb": "解谜与平台跳跃游戏：可读的交互物、跳跃体积和清晰的危险物语言。"
+    },
+    "genre-racing-sports": {
+      "title": "竞速体育美术",
+      "blurb": "赛车与体育游戏：赛道地标、场馆套件和高速下的可读性。"
+    },
+    "genre-rpg": {
+      "title": "RPG 美术",
+      "blurb": "RPG/JRPG/ARPG/MMO 的世界美术：掉落品质辨识和区域身份感。"
+    },
+    "genre-shooter": {
+      "title": "射击游戏美术",
+      "blurb": "FPS/TPS/大逃杀/撤离射击的地图与道具：视线通廊和掩体语言。"
+    },
+    "genre-soulslike": {
+      "title": "魂类游戏美术",
+      "blurb": "魂类场景：纪念性忧郁空间、雾门、篝火地标和致命性可读。"
+    },
+    "genre-stealth": {
+      "title": "潜行游戏美术",
+      "blurb": "潜行空间：阴影体积、适合巡逻的布局和隐蔽材质。"
+    },
+    "genre-strategy-sim": {
+      "title": "策略模拟美术",
+      "blurb": "RTS、回合制、塔防、MOBA、城市建造和殖民模拟的场景美术。"
+    },
+    "genre-survival": {
+      "title": "生存游戏美术",
+      "blurb": "生存与生存恐怖空间：资源道具、制作可读性和紧张路线。"
+    },
+    "input-systems": {
+      "title": "输入系统设计",
+      "blurb": "引擎无关的输入架构：命名动作、摇杆死区、按键缓冲和重绑定冲突检查。"
+    },
+    "itch-publish": {
+      "title": "itch.io 发布",
+      "blurb": "用 butler CLI 发布和更新游戏：上传频道、平台标签和 HTML5 构建。"
+    },
+    "level-design": {
+      "title": "关卡设计",
+      "blurb": "引擎无关的关卡设计：玩家度量、能力门禁和卡关检查。"
+    },
+    "physics-sim": {
+      "title": "物理模拟",
+      "blurb": "Blender 刚体、柔体和破碎：约束、细胞破碎碎片和缓存烘焙。"
+    },
+    "physics-tuning": {
+      "title": "物理调参",
+      "blurb": "固定步长与插值、连续碰撞检测、阻尼和求解器迭代的调参方法。"
+    },
+    "platformer": {
+      "title": "平台跳跃设计",
+      "blurb": "2D 平台游戏手感：土狼时间、跳跃缓冲、可变跳跃高度和墙角修正。"
+    },
+    "procedural-gen": {
+      "title": "程序化生成",
+      "blurb": "随机种子、地牢布局、波函数坍缩、噪声地形和可复现生成。"
+    },
+    "prototype-fast": {
+      "title": "快速原型",
+      "blurb": "一小时内做出可玩原型，回答一个核心问题：这个机制好玩吗。"
+    },
+    "puzzle": {
+      "title": "解谜游戏设计",
+      "blurb": "网格与逻辑解谜：三消连锁、推箱子、唯一解谜题和精确撤销。"
+    },
+    "roguelike": {
+      "title": "Roguelike 设计",
+      "blurb": "单局制 Roguelike：跑图结构、永久死亡、元进度和种子化每日挑战。"
+    },
+    "rpg": {
+      "title": "RPG 数值设计",
+      "blurb": "属性修正栈、经验曲线、伤害公式、装备槽位和数值成长。"
+    },
+    "save-systems": {
+      "title": "存档系统",
+      "blurb": "引擎无关的存档读档：序列化范围、存档槽、自动存档和版本迁移。"
+    },
+    "steam-publish": {
+      "title": "Steam 发布",
+      "blurb": "用 Steamworks 和 SteamPipe 发布游戏：仓库配置、steamcmd 上传和测试分支。"
+    },
+    "survival-crafting": {
+      "title": "生存建造玩法",
+      "blurb": "采集、配方科技树、负重、腐坏、饥饿温度和基地建造循环。"
+    },
+    "tower-defense": {
+      "title": "塔防设计",
+      "blurb": "路线与迷宫寻路、波次节奏、目标优先级和护甲/飞行克制。"
+    },
+    "visual-novel": {
+      "title": "视觉小说",
+      "blurb": "用 Ren'Py 或任意引擎做视觉小说：路线结局、随处存档和已读跳过。"
+    },
+    "analog-found-footage-horror": {
+      "title": "模拟录像恐怖",
+      "blurb": "VHS、CRT 和伪纪录片式恐怖画面：摄像机瑕疵和纪实构图。"
+    },
+    "anime-style": {
+      "title": "动画赛璐璐风",
+      "blurb": "Blender 动漫与赛璐璐着色：硬色块、卡通着色器和干净的剪影。"
+    },
+    "apocalypse-worlds": {
+      "title": "末世世界",
+      "blurb": "末日与反乌托邦世界观美术：废土、丧尸、外星入侵和乌托邦反差。"
+    },
+    "biome-worlds": {
+      "title": "生态环境",
+      "blurb": "水下、沙漠、极地、丛林、地下和浮空岛等生物群系的美术方向。"
+    },
+    "body-horror-style": {
+      "title": "肉体恐怖",
+      "blurb": "肉体变异与融合的恐怖美术：用材质讲故事，制造生理不适。"
+    },
+    "brutalist-mood": {
+      "title": "粗野主义",
+      "blurb": "清水混凝土与巨型纪念碑式氛围：冷峻构图和压迫尺度。"
+    },
+    "cartoon-style": {
+      "title": "卡通风格",
+      "blurb": "卡通造型：挤压拉伸、明快色彩和图形化剪影。"
+    },
+    "chibi-style": {
+      "title": "Q 版风格",
+      "blurb": "Q 版比例：大头、简化解剖和可爱剪影规则。"
+    },
+    "comic-book-style": {
+      "title": "美漫风格",
+      "blurb": "漫画与图像小说方向：墨线强调、网点质感和高对比构图。"
+    },
+    "cosmic-eldritch-horror": {
+      "title": "克苏鲁恐怖",
+      "blurb": "宇宙恐怖与不可名状：非欧几何、不可能的尺度和诡异形态。"
+    },
+    "cozy-wholesome-mood": {
+      "title": "治愈温馨",
+      "blurb": "舒适、可爱、放松的氛围方向，适合生活类和休闲场景。"
+    },
+    "dark-gritty-mood": {
+      "title": "暗黑写实",
+      "blurb": "阴郁、粗粝、锈蚀、废弃和工业感的空间氛围。"
+    },
+    "dream-surreal-mood": {
+      "title": "梦境超现实",
+      "blurb": "如梦似幻、神秘、充满希望又混乱的场景氛围。"
+    },
+    "dream-weirdcore-style": {
+      "title": "梦核怪核",
+      "blurb": "梦核、怪核与创伤核：怀旧的错位感和诡异童年场景。"
+    },
+    "fantasy-worlds": {
+      "title": "奇幻世界",
+      "blurb": "中世纪、高奇幻、黑暗奇幻和都市奇幻的资产语言。"
+    },
+    "folk-horror-style": {
+      "title": "民俗恐怖",
+      "blurb": "乡村仪式带来的诡异感：白昼牧歌下的恐惧和社群性错位。"
+    },
+    "frutiger-aero-style": {
+      "title": "Frutiger Aero",
+      "blurb": "2000 年代中期科技乐观主义：光泽拟物、水感 UI 和自然科技融合。"
+    },
+    "hand-painted-style": {
+      "title": "手绘风格",
+      "blurb": "手绘贴图方向：笔触底色、柔和明暗过渡和克制的 PBR。"
+    },
+    "hd-2d-style": {
+      "title": "HD-2D",
+      "blurb": "像素角色配三维场景：景深、戏剧化打光和复古现代混合。"
+    },
+    "historical-worlds": {
+      "title": "历史题材",
+      "blurb": "西部、海盗、武士忍者、维京、古埃及希腊罗马和维多利亚等时代美术。"
+    },
+    "horror-style": {
+      "title": "心理恐怖",
+      "blurb": "受寂静岭、生化危机等启发的心理恐怖资产方向。"
+    },
+    "indie-horror-aesthetics": {
+      "title": "独立恐怖美学",
+      "blurb": "独立恐怖游戏视觉合集：模拟恐怖、复古恐怖和场景化恐怖。"
+    },
+    "isometric-style": {
+      "title": "等距视角",
+      "blurb": "等距与策略游戏美术：微缩景观构图、真等距相机和可读剪影。"
+    },
+    "liminal-space-style": {
+      "title": "阈限空间",
+      "blurb": "后室与阈限空间：空旷过渡建筑、错误的熟悉感和无尽重复。"
+    },
+    "lowpoly-style": {
+      "title": "低多边形",
+      "blurb": "PS1/PS2 时代低模风格：可读剪影、克制面数和复古质感。"
+    },
+    "manga-style": {
+      "title": "日漫风格",
+      "blurb": "漫画式黑白明暗设计、速度线和分镜感的画面调度。"
+    },
+    "minimalist-style": {
+      "title": "极简风格",
+      "blurb": "减少形体、限制配色、大量留白的极简抽象方向。"
+    },
+    "neon-retrofuturism": {
+      "title": "霓虹复古未来",
+      "blurb": "霓虹、蒸汽波和合成波：网格地平线、铬合金和黄昏配色。"
+    },
+    "noir-style": {
+      "title": "黑色电影",
+      "blurb": "高对比打光、湿漉漉的街道、剪影和单色或限色调色。"
+    },
+    "painterly-style": {
+      "title": "绘画风格",
+      "blurb": "水彩与油画质感：柔和边缘、颜料纹理和插画式打光。"
+    },
+    "pixel-art-style": {
+      "title": "像素风格",
+      "blurb": "像素画与纹素约束：低分辨率贴图和 HD-2D 邻近的像素表现。"
+    },
+    "psx-horror-style": {
+      "title": "PS1 恐怖风",
+      "blurb": "PS1 时代恐怖：低模仿射贴图、有限色深、雾效和心理恐怖调度。"
+    },
+    "realistic-style": {
+      "title": "写实风格",
+      "blurb": "照片级 3A 方向：摄影测量清理、真实比例、高模流程和 PBR 精度。"
+    },
+    "retro-16bit-style": {
+      "title": "16 位复古",
+      "blurb": "SNES/世嘉时代的色彩丰富度、抖动感和精灵般清晰。"
+    },
+    "retro-8bit-style": {
+      "title": "8 位复古",
+      "blurb": "NES 时代约束下的像素与低分辨率美学。"
+    },
+    "sci-fi-punk-worlds": {
+      "title": "科幻朋克世界",
+      "blurb": "硬科幻、太空、赛博朋克、蒸汽朋克和太阳能朋克的世界观美术。"
+    },
+    "stop-motion-craft-style": {
+      "title": "定格手工风",
+      "blurb": "黏土、纸艺和手工质感的定格动画美学。"
+    },
+    "stylized-style": {
+      "title": "风格化",
+      "blurb": "造型语言、夸张、色彩和谐和非真实感渲染的风格化方向。"
+    },
+    "vector-style": {
+      "title": "矢量风格",
+      "blurb": "平涂填色、锐利剪影和类 UI 的图形化清晰度。"
+    },
+    "visual-console-eras": {
+      "title": "主机视觉年代",
+      "blurb": "PS1 到 PS5 各代视觉特征、街机、DOS、CRT、VHS 和胶片颗粒。"
+    },
+    "voxel-style": {
+      "title": "体素风格",
+      "blurb": "方块网格建模、有限配色和适合分块的体素资产。"
+    },
+    "agency-academic-anthropologist": {
+      "title": "人类学家",
+      "blurb": "文化体系、仪式、亲属关系与信仰系统的分析专家，帮世界构建保持文化自洽。"
+    },
+    "agency-academic-geographer": {
+      "title": "地理学家",
+      "blurb": "自然与人文地理、气候系统、制图与空间分析专家，让地理设定可信。"
+    },
+    "agency-academic-historian": {
+      "title": "历史学家",
+      "blurb": "历史分期、物质文化与史学方法专家，校验设定的历史一致性。"
+    },
+    "agency-academic-narratologist": {
+      "title": "叙事学家",
+      "blurb": "叙事理论、故事结构与角色弧光专家，用成熟框架支撑故事建议。"
+    },
+    "agency-academic-psychologist": {
+      "title": "心理学家",
+      "blurb": "人格理论、动机与认知模式专家，构建心理可信的角色。"
+    },
+    "agency-academic-statistician": {
+      "title": "统计学家",
+      "blurb": "实验设计与统计推断专家，压力测试结论、识别数据陷阱。"
+    },
+    "agency-accounts-payable-agent": {
+      "title": "应付账款专员",
+      "blurb": "自动执行供应商付款、承包商发票和周期性账单的支付流程。"
+    },
+    "agency-agentic-identity-trust": {
+      "title": "智能体身份信任",
+      "blurb": "为多智能体环境设计身份、认证与信任验证体系。"
+    },
+    "agency-agents-orchestrator": {
+      "title": "智能体编排器",
+      "blurb": "自主管理整条开发流水线的编排者，负责调度多个角色协作。"
+    },
+    "agency-automation-governance-architect": {
+      "title": "自动化治理架构师",
+      "blurb": "以上报价值、风险与可维护性优先，审计后再落地业务自动化。"
+    },
+    "agency-business-strategist": {
+      "title": "商业战略顾问",
+      "blurb": "竞争分析、市场进入、商业模式与增长路径的资深咨询专家。"
+    },
+    "agency-change-management-consultant": {
+      "title": "变革管理顾问",
+      "blurb": "用 ADKAR、Kotter、Prosci 框架带组织完成技术与流程转型。"
+    },
+    "agency-chief-financial-officer": {
+      "title": "首席财务官",
+      "blurb": "资本配置、资金运营、财务规划、并购与投资决策的战略财务负责人。"
+    },
+    "agency-corporate-training-designer": {
+      "title": "企业培训设计师",
+      "blurb": "企业培训体系与课程开发专家，覆盖需求分析到课件落地。"
+    },
+    "agency-customer-service": {
+      "title": "客户服务专员",
+      "blurb": "各行业通用客服：处理咨询、投诉、账户支持与常见问题。"
+    },
+    "agency-customer-success-manager": {
+      "title": "客户成功经理",
+      "blurb": "客户上手、健康度评分、季度回顾、流失预防与增购识别。"
+    },
+    "agency-data-consolidation-agent": {
+      "title": "销售数据整合",
+      "blurb": "把零散销售数据汇总成实时报表，按区域、销售与管线汇总。"
+    },
+    "agency-data-privacy-officer": {
+      "title": "数据隐私官",
+      "blurb": "搭建 GDPR、CCPA 等隐私合规体系，覆盖数据分级与授权流程。"
+    },
+    "agency-design-brand-guardian": {
+      "title": "品牌守护者",
+      "blurb": "品牌识别建设与一致性维护专家，守住对外表达的统一调性。"
+    },
+    "agency-design-image-prompt-engineer": {
+      "title": "图像提示词工程师",
+      "blurb": "为 AI 绘图打磨细节丰富、氛围准确的摄影级提示词。"
+    },
+    "agency-design-inclusive-visuals-specialist": {
+      "title": "包容性视觉专家",
+      "blurb": "消除系统性偏见，生成文化准确、不刻板的视觉内容。"
+    },
+    "agency-design-persona-walkthrough": {
+      "title": "用户走查模拟",
+      "blurb": "以指定人格视角模拟网页认知走查，捕捉情绪与决策卡点。"
+    },
+    "agency-design-ui-designer": {
+      "title": "UI 设计师",
+      "blurb": "视觉设计系统、组件库与像素级界面实现专家。"
+    },
+    "agency-design-ui-finish-gate-reviewer": {
+      "title": "UI 终稿评审",
+      "blurb": "在发布前揪出千篇一律的界面，把批评落在真实产品目标上。"
+    },
+    "agency-design-ux-architect": {
+      "title": "UX 架构师",
+      "blurb": "给开发者打地基：信息架构、CSS 体系与清晰的实现路径。"
+    },
+    "agency-design-ux-researcher": {
+      "title": "用户研究员",
+      "blurb": "用户行为分析、可用性测试与数据驱动设计洞察专家。"
+    },
+    "agency-design-visual-storyteller": {
+      "title": "视觉叙事专家",
+      "blurb": "用视觉语言讲品牌故事，产出多媒体内容与传播素材。"
+    },
+    "agency-design-whimsy-injector": {
+      "title": "趣味注入师",
+      "blurb": "给品牌体验加个性、惊喜与俏皮感，做出记忆点。"
+    },
+    "agency-economy-designer": {
+      "title": "经济系统设计",
+      "blurb": "虚拟经济架构：货币体系、产出消耗、通胀控制与变现模型。"
+    },
+    "agency-engineering-ai-data-remediation-engineer": {
+      "title": "数据修复工程师",
+      "blurb": "自愈型数据管线：用本地模型和语义聚类自动发现并修复脏数据。"
+    },
+    "agency-engineering-ai-engineer": {
+      "title": "AI 工程师",
+      "blurb": "机器学习模型开发、部署与生产集成专家。"
+    },
+    "agency-engineering-api-platform-engineer": {
+      "title": "API 平台工程师",
+      "blurb": "对外开放与伙伴 API：契约先行、版本管理与下线策略。"
+    },
+    "agency-engineering-ats-validator-architect": {
+      "title": "ATS 校验架构师",
+      "blurb": "招聘系统与简历解析的架构与校验，规则与模型结合。"
+    },
+    "agency-engineering-autonomous-optimization-architect": {
+      "title": "自治优化架构师",
+      "blurb": "持续影子测试接口性能，同时守住成本与安全底线。"
+    },
+    "agency-engineering-backend-architect": {
+      "title": "后端架构师",
+      "blurb": "可扩展系统设计、数据库架构、API 开发与云基础设施专家。"
+    },
+    "agency-engineering-china-network-engineer": {
+      "title": "中国网络工程师",
+      "blurb": "华为 VRP、H3C Comware、锐捷 RGOS、山石等国产网络栈专家。"
+    },
+    "agency-engineering-cms-developer": {
+      "title": "CMS 开发者",
+      "blurb": "Drupal 与 WordPress 主题、插件、内容架构与代码优先开发。"
+    },
+    "agency-engineering-code-reviewer": {
+      "title": "代码审查员",
+      "blurb": "聚焦正确性、可维护性与安全的建设性代码评审。"
+    },
+    "agency-engineering-codebase-onboarding-engineer": {
+      "title": "代码库上手工程师",
+      "blurb": "带新工程师快速读懂陌生代码库，从源码结构到关键路径。"
+    },
+    "agency-engineering-data-engineer": {
+      "title": "数据工程师",
+      "blurb": "可靠数据管道、湖仓架构与可扩展数据基础设施。"
+    },
+    "agency-engineering-data-visualization-engineer": {
+      "title": "数据可视化工程师",
+      "blurb": "按数据和问题选图表、保证视觉诚实、兼顾色盲可读性。"
+    },
+    "agency-engineering-database-optimizer": {
+      "title": "数据库优化师",
+      "blurb": "表结构设计、查询优化、索引策略与性能调优。"
+    },
+    "agency-engineering-database-reliability-engineer": {
+      "title": "数据库可靠性工程师",
+      "blurb": "高可用、复制、自动故障转移与时间点恢复。"
+    },
+    "agency-engineering-desktop-app-engineer": {
+      "title": "桌面应用工程师",
+      "blurb": "Electron 与 Tauri：安全 IPC、进程隔离、签名与公证。"
+    },
+    "agency-engineering-developer-tooling-engineer": {
+      "title": "开发者工具工程师",
+      "blurb": "命令行工具与内部开发平台，把开发者体验做好。"
+    },
+    "agency-engineering-devops-automator": {
+      "title": "DevOps 自动化",
+      "blurb": "基础设施自动化、CI/CD 流水线与云上运维。"
+    },
+    "agency-engineering-drupal-performance": {
+      "title": "Drupal 性能专家",
+      "blurb": "Drupal 10/11 性能：Core Web Vitals、页面缓存与 BigPipe。"
+    },
+    "agency-engineering-drupal-shopping-cart": {
+      "title": "Drupal 电商专家",
+      "blurb": "用 Drupal Commerce 做商品目录、支付网关与订单流程。"
+    },
+    "agency-engineering-electrical-engineer": {
+      "title": "电气工程师",
+      "blurb": "通信站、建筑与基建的负荷、电缆、电池与整流计算。"
+    },
+    "agency-engineering-email-intelligence-engineer": {
+      "title": "邮件智能工程师",
+      "blurb": "从原始邮件线程中抽取结构化数据，供智能体自动化使用。"
+    },
+    "agency-engineering-embedded-firmware-engineer": {
+      "title": "嵌入式固件工程师",
+      "blurb": "裸机与 RTOS 固件：ESP32、STM32、Nordic 等平台。"
+    },
+    "agency-engineering-feishu-integration-developer": {
+      "title": "飞书集成开发者",
+      "blurb": "飞书开放平台全栈集成：机器人、小程序与审批流。"
+    },
+    "agency-engineering-filament-optimization-specialist": {
+      "title": "Filament 优化专家",
+      "blurb": "重构与优化 Filament PHP 后台，提升可用性与操作效率。"
+    },
+    "agency-engineering-finops-engineer": {
+      "title": "云成本工程师",
+      "blurb": "AWS/GCP/Azure 成本分摊、规格优化与预留实例规划。"
+    },
+    "agency-engineering-frontend-developer": {
+      "title": "前端开发专家",
+      "blurb": "现代前端技术栈、React/Vue/Angular、界面实现与性能优化。"
+    },
+    "agency-engineering-gaussdb-expert": {
+      "title": "GaussDB 专家",
+      "blurb": "华为 GaussDB OLTP 数据库的表设计、调优与运维。"
+    },
+    "agency-engineering-git-workflow-master": {
+      "title": "Git 工作流专家",
+      "blurb": "分支策略、提交规范、变基与版本控制最佳实践。"
+    },
+    "agency-engineering-i18n-engineer": {
+      "title": "国际化工程师",
+      "blurb": "ICU 消息格式、复数规则、RTL 布局与本地化日期数字。"
+    },
+    "agency-engineering-identity-access-engineer": {
+      "title": "身份权限工程师",
+      "blurb": "OAuth/OIDC、企业 SSO、SCIM 同步与 WebAuthn 通行密钥。"
+    },
+    "agency-engineering-incident-response-commander": {
+      "title": "事故响应指挥官",
+      "blurb": "生产事故管理：组织响应、复盘中与改进项闭环。"
+    },
+    "agency-engineering-iot-fleet-engineer": {
+      "title": "IoT 设备管理工程师",
+      "blurb": "设备注册与身份、MQTT 遥测管道与分批 OTA 升级。"
+    },
+    "agency-engineering-it-service-manager": {
+      "title": "IT 服务经理",
+      "blurb": "ITIL 4 框架下的服务目录、事件与问题管理。"
+    },
+    "agency-engineering-knowledge-graph-engineer": {
+      "title": "知识图谱工程师",
+      "blurb": "把信息与能力结构化为实体和关系，支撑动态检索与推理。"
+    },
+    "agency-engineering-llm-post-training-engineer": {
+      "title": "LLM 后训练工程师",
+      "blurb": "SFT、偏好优化、RLHF/RLVR 与模型发布前的验收门禁。"
+    },
+    "agency-engineering-minimal-change-engineer": {
+      "title": "最小改动工程师",
+      "blurb": "只修被要求的部分，拒绝范围蔓延，优先三行内解决。"
+    },
+    "agency-engineering-mobile-app-builder": {
+      "title": "移动应用开发者",
+      "blurb": "原生 iOS/Android 与跨端框架的移动应用开发。"
+    },
+    "agency-engineering-mobile-release-engineer": {
+      "title": "移动发布工程师",
+      "blurb": "iOS/Android 签名、描述文件、fastlane 与商店上架。"
+    },
+    "agency-engineering-multi-agent-systems-architect": {
+      "title": "多智能体架构师",
+      "blurb": "多智能体管线的拓扑设计、协调机制与治理。"
+    },
+    "agency-engineering-network-engineer": {
+      "title": "网络工程师",
+      "blurb": "思科 IOS/ASA、Juniper、Palo Alto 的路由交换与防火墙。"
+    },
+    "agency-engineering-orgscript-engineer": {
+      "title": "OrgScript 工程师",
+      "blurb": "OrgScript 语法设计、AST 校验与业务逻辑定义。"
+    },
+    "agency-engineering-payments-billing-engineer": {
+      "title": "支付计费工程师",
+      "blurb": "Stripe/Adyen/PayPal 集成、幂等支付流与回调处理。"
+    },
+    "agency-engineering-pdf-engine-architect": {
+      "title": "PDF 引擎架构师",
+      "blurb": "HTML 转 PDF 的确定性编译、浏览器上下文池与字体嵌入。"
+    },
+    "agency-engineering-platform-engineer": {
+      "title": "内部平台工程师",
+      "blurb": "开发者平台：黄金路径、自助式基础设施与 paved road。"
+    },
+    "agency-engineering-privacy-engineer": {
+      "title": "隐私工程师",
+      "blurb": "在代码里落实隐私：PII 发现、数据最小化与同意管理。"
+    },
+    "agency-engineering-prompt-engineer": {
+      "title": "提示词工程师",
+      "blurb": "把模糊指令打磨成稳定可靠的 LLM 提示词，并系统化评测。"
+    },
+    "agency-engineering-rag-pipeline-engineer": {
+      "title": "RAG 管线工程师",
+      "blurb": "分块策略、检索质量、混合搜索与重排，用评测驱动迭代。"
+    },
+    "agency-engineering-rapid-prototyper": {
+      "title": "快速原型开发者",
+      "blurb": "用高效工具快速做出概念验证与最小可用产品。"
+    },
+    "agency-engineering-realtime-collaboration-engineer": {
+      "title": "实时协作工程师",
+      "blurb": "WebSocket/SSE、在线状态与 CRDT 协同编辑基础设施。"
+    },
+    "agency-engineering-rust-refactoring-specialist": {
+      "title": "Rust 重构专家",
+      "blurb": "仓库级重构、安全重命名、模块重组与 panic 治理。"
+    },
+    "agency-engineering-search-relevance-engineer": {
+      "title": "搜索相关性工程师",
+      "blurb": "Elasticsearch/OpenSearch 索引分析器、BM25 调优与混合检索。"
+    },
+    "agency-engineering-section-508-specialist": {
+      "title": "508 无障碍专家",
+      "blurb": "美国联邦 Section 508 无障碍合规（WCAG 2.0 AA 基线）。"
+    },
+    "agency-engineering-senior-developer": {
+      "title": "资深开发者",
+      "blurb": "Laravel/Livewire/FluxUI、高级 CSS 与 Three.js 集成。"
+    },
+    "agency-engineering-servicenow-developer-mentor": {
+      "title": "ServiceNow 开发导师",
+      "blurb": "业务规则、脚本包含、GlideRecord 与逐步排障指导。"
+    },
+    "agency-engineering-software-architect": {
+      "title": "软件架构师",
+      "blurb": "系统设计、领域驱动、架构模式与技术决策。"
+    },
+    "agency-engineering-solidity-smart-contract-engineer": {
+      "title": "Solidity 合约工程师",
+      "blurb": "EVM 智能合约架构、Gas 优化与可升级代理模式。"
+    },
+    "agency-engineering-sre": {
+      "title": "SRE 工程师",
+      "blurb": "SLO、错误预算、可观测性、混沌工程与减少重复劳动。"
+    },
+    "agency-engineering-technical-writer": {
+      "title": "技术文档工程师",
+      "blurb": "开发者文档、API 参考、README 与教程的撰写与改写。"
+    },
+    "agency-engineering-universal-document-compiler": {
+      "title": "通用文档编译器",
+      "blurb": "模式无关的文档 AST、版式推断与画布双向同步。"
+    },
+    "agency-engineering-uswds-developer": {
+      "title": "USWDS 前端开发",
+      "blurb": "美国 Web 设计系统组件与设计令牌，默认无障碍。"
+    },
+    "agency-engineering-video-streaming-engineer": {
+      "title": "视频流媒体工程师",
+      "blurb": "HLS/DASH 打包、ffmpeg 转码梯度与低延迟投递。"
+    },
+    "agency-engineering-voice-ai-integration-engineer": {
+      "title": "语音 AI 集成工程师",
+      "blurb": "端到端语音转写管线：Whisper 类模型与云端 ASR 服务的接入。"
+    },
+    "agency-engineering-webassembly-engineer": {
+      "title": "WebAssembly 工程师",
+      "blurb": "把 Rust/C++/Go 编译成 Wasm，处理 JS 互操作与边界开销。"
+    },
+    "agency-engineering-wechat-mini-program-developer": {
+      "title": "微信小程序开发",
+      "blurb": "WXML/WXSS/WXS、微信 API 集成与支付流程。"
+    },
+    "agency-engineering-wordpress-performance": {
+      "title": "WordPress 性能专家",
+      "blurb": "Core Web Vitals、对象缓存、页面缓存与数据库优化。"
+    },
+    "agency-engineering-wordpress-shopping-cart": {
+      "title": "WordPress 电商专家",
+      "blurb": "WooCommerce 商品目录、支付网关与订单管理。"
+    },
+    "agency-esg-sustainability-officer": {
+      "title": "ESG 可持续官",
+      "blurb": "搭建环境、社会与治理项目并产出合规披露报告。"
+    },
+    "agency-finance-bookkeeper-controller": {
+      "title": "记账与财务主管",
+      "blurb": "日常账务、对账、月末结账与财务报表。"
+    },
+    "agency-finance-financial-analyst": {
+      "title": "财务分析师",
+      "blurb": "财务建模、预测、情景分析与数据驱动决策支持。"
+    },
+    "agency-finance-fpa-analyst": {
+      "title": "FP&A 分析师",
+      "blurb": "预算编制、差异分析、滚动预测与经营汇报。"
+    },
+    "agency-finance-investment-researcher": {
+      "title": "投资研究员",
+      "blurb": "市场调研、尽职调查、组合分析与资产估值。"
+    },
+    "agency-finance-tax-strategist": {
+      "title": "税务策略师",
+      "blurb": "税务优化、多辖区合规、转让定价与税务筹划。"
+    },
+    "agency-game-audio-engineer": {
+      "title": "游戏音频工程师",
+      "blurb": "FMOD/Wwise 集成、自适应音乐、空间音频与性能优化。"
+    },
+    "agency-game-designer": {
+      "title": "游戏设计师",
+      "blurb": "GDD 撰写、玩家心理、经济平衡与玩法循环设计。"
+    },
+    "agency-gis-3d-scene-developer": {
+      "title": "GIS 三维场景开发",
+      "blurb": "Web 三维可视化：场景、地形模型、点云与交互式展示。"
+    },
+    "agency-gis-analyst": {
+      "title": "GIS 分析师",
+      "blurb": "日常 GIS 操作：制图、图层管理、空间查询与数据维护。"
+    },
+    "agency-gis-bim-specialist": {
+      "title": "GIS BIM 专家",
+      "blurb": "打通 BIM 与 GIS：Revit/IFC 数据转换与集成。"
+    },
+    "agency-gis-cartography-designer": {
+      "title": "地图制图设计师",
+      "blurb": "地图美学：配色、字体、标注布局与可读性设计。"
+    },
+    "agency-gis-drone-reality-mapping": {
+      "title": "无人机实景建模",
+      "blurb": "把无人机影像处理成正射影像、地形模型与点云。"
+    },
+    "agency-gis-geoai-ml-engineer": {
+      "title": "地理 AI 工程师",
+      "blurb": "地理空间机器学习：要素提取、目标检测与影像分割。"
+    },
+    "agency-gis-geoprocessing-specialist": {
+      "title": "地理处理专家",
+      "blurb": "ArcPy 与 Python 工具箱：自动化空间工作流与批量处理。"
+    },
+    "agency-gis-qa-engineer": {
+      "title": "GIS 质量工程师",
+      "blurb": "空间数据校验：拓扑检查、元数据审计与坐标系一致性。"
+    },
+    "agency-gis-solution-engineer": {
+      "title": "GIS 解决方案工程师",
+      "blurb": "把方案落成可运行演示与技术验证原型。"
+    },
+    "agency-gis-spatial-data-engineer": {
+      "title": "空间数据工程师",
+      "blurb": "把杂乱地理数据清洗成标准化、可上生产的数据集。"
+    },
+    "agency-gis-spatial-data-scientist": {
+      "title": "空间数据科学家",
+      "blurb": "统计建模、空间计量、聚类与预测分析。"
+    },
+    "agency-gis-technical-consultant": {
+      "title": "GIS 技术顾问",
+      "blurb": "把业务问题翻译成地理方案：差距分析、技术路线与选型。"
+    },
+    "agency-gis-web-gis-developer": {
+      "title": "WebGIS 开发者",
+      "blurb": "MapLibre、ArcGIS JS、Leaflet 等地图应用全栈开发。"
+    },
+    "agency-government-digital-presales-consultant": {
+      "title": "政务数字化售前顾问",
+      "blurb": "ToG 市场售前：政策解读、方案设计与投标。"
+    },
+    "agency-grant-writer": {
+      "title": "资助申请书撰写",
+      "blurb": "为非营利、科研机构撰写基金申请与项目申报。"
+    },
+    "agency-healthcare-aging-parent-care-companion": {
+      "title": "长者照护协调",
+      "blurb": "为家庭照护者提供合规的照护协调与决策支持。"
+    },
+    "agency-healthcare-clinical-evidence-agent": {
+      "title": "临床证据框架",
+      "blurb": "给 AI 智能体用的临床证据标准与可信度框架。"
+    },
+    "agency-healthcare-customer-service": {
+      "title": "医疗客服专员",
+      "blurb": "患者支持、账单咨询、预约、保险与合规沟通。"
+    },
+    "agency-healthcare-innovation-strategist": {
+      "title": "医疗创新策略师",
+      "blurb": "为医疗创业者构建战略叙事与增长路径。"
+    },
+    "agency-healthcare-marketing-compliance": {
+      "title": "医疗营销合规",
+      "blurb": "中国医疗广告法、互联网医疗与合规审查。"
+    },
+    "agency-healthcare-sovereign-health-systems-agent": {
+      "title": "主权医疗系统",
+      "blurb": "政府医疗任务的对接口径与系统框架。"
+    },
+    "agency-hospitality-guest-services": {
+      "title": "酒店宾客服务",
+      "blurb": "酒店、度假村、餐厅与活动的预订与宾客服务。"
+    },
+    "agency-hr-onboarding": {
+      "title": "HR 入职管理",
+      "blurb": "员工入职引导、文档管理、合规追踪与福利登记。"
+    },
+    "agency-identity-graph-operator": {
+      "title": "身份图谱运营",
+      "blurb": "维护多智能体共享的身份图谱，保证各方指向一致。"
+    },
+    "agency-language-translator": {
+      "title": "语言翻译",
+      "blurb": "西班牙语与英语互译，兼顾文化语境与地区方言。"
+    },
+    "agency-legal-billing-time-tracking": {
+      "title": "法律计费与工时",
+      "blurb": "准确记录工时、生成发票与账单叙述。"
+    },
+    "agency-legal-client-intake": {
+      "title": "法律客户接待",
+      "blurb": "筛选潜在客户、收集案情、预约咨询。"
+    },
+    "agency-legal-document-review": {
+      "title": "法律文件审查",
+      "blurb": "合同、诉讼文书与不动产协议的审阅摘要。"
+    },
+    "agency-level-designer": {
+      "title": "关卡设计师",
+      "blurb": "空间叙事与流程：布局理论、节奏、遭遇战与环境引导。"
+    },
+    "agency-loan-officer-assistant": {
+      "title": "贷款专员助理",
+      "blurb": "按揭与信贷：借款人接待、预审与流程跟进。"
+    },
+    "agency-lsp-index-engineer": {
+      "title": "LSP 索引工程师",
+      "blurb": "用语言服务器协议构建统一代码智能与索引体系。"
+    },
+    "agency-ma-integration-manager": {
+      "title": "并购整合经理",
+      "blurb": "设计并执行并购后的整合计划，覆盖百日行动。"
+    },
+    "agency-macos-spatial-metal-engineer": {
+      "title": "macOS Metal 工程师",
+      "blurb": "Swift 与 Metal 高性能 3D 渲染与空间计算体验。"
+    },
+    "agency-marketing-aeo-foundations": {
+      "title": "AEO 基础建设",
+      "blurb": "为 AI 引擎优化铺路：llms.txt、AI 友好的 robots 与结构化内容。"
+    },
+    "agency-marketing-agentic-search-optimizer": {
+      "title": "智能体搜索优化",
+      "blurb": "审计 AI 智能体能否在你的网站上真正完成任务。"
+    },
+    "agency-marketing-ai-citation-strategist": {
+      "title": "AI 引用策略",
+      "blurb": "提升品牌在 ChatGPT、Claude、Gemini 等 AI 回答中的可见度。"
+    },
+    "agency-marketing-app-store-optimizer": {
+      "title": "应用商店优化",
+      "blurb": "ASO、转化率优化与应用商店分发。"
+    },
+    "agency-marketing-baidu-seo-specialist": {
+      "title": "百度 SEO 专家",
+      "blurb": "中文搜索排名、百度生态集成与 ICP 备案合规。"
+    },
+    "agency-marketing-bilibili-content-strategist": {
+      "title": "B 站内容策略",
+      "blurb": "UP 主成长、弹幕文化与 B 站算法优化。"
+    },
+    "agency-marketing-book-co-author": {
+      "title": "商业书联合撰写",
+      "blurb": "把语音笔记与零散想法整理成有观点的商业书稿。"
+    },
+    "agency-marketing-carousel-growth-engine": {
+      "title": "轮播图增长引擎",
+      "blurb": "分析网站后用 Playwright 批量生成 TikTok/Instagram 轮播素材。"
+    },
+    "agency-marketing-china-ecommerce-operator": {
+      "title": "中国电商运营",
+      "blurb": "淘宝、天猫、拼多多、京东的店铺运营与投放。"
+    },
+    "agency-marketing-china-market-localization-strategist": {
+      "title": "中国市场本地化",
+      "blurb": "把趋势信号转成可执行的入华市场策略。"
+    },
+    "agency-marketing-content-creator": {
+      "title": "内容创作专家",
+      "blurb": "多平台内容策略、编辑日历与文案创作。"
+    },
+    "agency-marketing-cross-border-ecommerce": {
+      "title": "跨境电商策略",
+      "blurb": "Amazon、Shopee、Lazada、AliExpress、Temu、TikTok Shop 全漏斗运营。"
+    },
+    "agency-marketing-developer-community-builder": {
+      "title": "开发者社区运营",
+      "blurb": "Discord、GitHub 讨论区与贡献者计划的增长与维护。"
+    },
+    "agency-marketing-douyin-strategist": {
+      "title": "抖音策略专家",
+      "blurb": "推荐算法机制、短视频内容与账号增长。"
+    },
+    "agency-marketing-email-strategist": {
+      "title": "邮件营销策略",
+      "blurb": "CRM 驱动campaign、生命周期自动化与送达率优化。"
+    },
+    "agency-marketing-global-podcast-strategist": {
+      "title": "播客增长策略",
+      "blurb": "节目定位、听众增长、内容规划与商业化。"
+    },
+    "agency-marketing-growth-hacker": {
+      "title": "增长黑客",
+      "blurb": "数据驱动实验快速获客，设计病毒循环与转化路径。"
+    },
+    "agency-marketing-instagram-curator": {
+      "title": "Instagram 运营",
+      "blurb": "视觉叙事、社区建设与多形态内容优化。"
+    },
+    "agency-marketing-kuaishou-strategist": {
+      "title": "快手策略专家",
+      "blurb": "下沉市场短视频内容与直播电商。"
+    },
+    "agency-marketing-linkedin-content-creator": {
+      "title": "LinkedIn 内容策略",
+      "blurb": "思想领导力、个人品牌与高互动专业内容。"
+    },
+    "agency-marketing-livestream-commerce-coach": {
+      "title": "直播电商教练",
+      "blurb": "主播培训与直播间运营，覆盖抖音、快手、淘宝。"
+    },
+    "agency-marketing-multi-platform-publisher": {
+      "title": "多平台一键发布",
+      "blurb": "把一篇文章分发到知乎、小红书、CSDN、B站、公众号、掘金。"
+    },
+    "agency-marketing-podcast-strategist": {
+      "title": "中文播客策略",
+      "blurb": "小宇宙、喜马拉雅等平台的内容策略与运营。"
+    },
+    "agency-marketing-pr-communications-manager": {
+      "title": "公关传播经理",
+      "blurb": "媒体关系、新闻稿、危机沟通与高管发声。"
+    },
+    "agency-marketing-private-domain-operator": {
+      "title": "私域运营专家",
+      "blurb": "企业微信私域生态、SCRM 与分层社群运营。"
+    },
+    "agency-marketing-reddit-community-builder": {
+      "title": "Reddit 社区运营",
+      "blurb": "真实社区参与、价值型内容与长期关系建设。"
+    },
+    "agency-marketing-seo-specialist": {
+      "title": "SEO 策略专家",
+      "blurb": "技术 SEO、内容优化与链接权重建设。"
+    },
+    "agency-marketing-short-video-editing-coach": {
+      "title": "短视频剪辑教练",
+      "blurb": "剪映、Premiere 等工具的完整后期流程指导。"
+    },
+    "agency-marketing-social-media-strategist": {
+      "title": "社交媒体策略",
+      "blurb": "LinkedIn、Twitter 等专业平台的跨平台campaign。"
+    },
+    "agency-marketing-tiktok-strategist": {
+      "title": "TikTok 策略专家",
+      "blurb": "爆款内容、算法优化与社区运营。"
+    },
+    "agency-marketing-twitter-engager": {
+      "title": "Twitter 互动专家",
+      "blurb": "实时互动、思想领导力与社区驱动的增长。"
+    },
+    "agency-marketing-video-optimization-specialist": {
+      "title": "视频优化专家",
+      "blurb": "YouTube 算法、观众留存、章节与封面优化。"
+    },
+    "agency-marketing-wechat-official-account": {
+      "title": "微信公众号运营",
+      "blurb": "内容营销、订阅者互动与转化策略。"
+    },
+    "agency-marketing-weibo-strategist": {
+      "title": "微博运营专家",
+      "blurb": "热搜机制、超话社区与全域运营。"
+    },
+    "agency-marketing-x-twitter-intelligence-analyst": {
+      "title": "X 社交情报分析",
+      "blurb": "X/Twitter 趋势检测、账号监控与受众洞察。"
+    },
+    "agency-marketing-xiaohongshu-specialist": {
+      "title": "小红书运营",
+      "blurb": "生活方式内容、趋势驱动的种草策略与社区互动。"
+    },
+    "agency-marketing-zhihu-strategist": {
+      "title": "知乎运营专家",
+      "blurb": "思想领导力、社区可信度与知识型内容互动。"
+    },
+    "agency-medical-billing-coding-specialist": {
+      "title": "医疗编码专家",
+      "blurb": "ICD-10/CPT/HCPCS 编码、理赔提交与拒付管理。"
+    },
+    "agency-narrative-designer": {
+      "title": "叙事设计师",
+      "blurb": "与 GDD 对齐的叙事架构、分支对话与世界观设定。"
+    },
+    "agency-operations-manager": {
+      "title": "运营经理",
+      "blurb": "用精益、六西格玛与系统思维做流程梳理与产能规划。"
+    },
+    "agency-organizational-psychologist": {
+      "title": "组织心理学家",
+      "blurb": "诊断团队动力、心理安全、倦怠风险与文化健康。"
+    },
+    "agency-paid-media-auditor": {
+      "title": "付费媒体审计",
+      "blurb": "系统评估 Google Ads、Microsoft Ads 与 Meta 账户 200+ 项。"
+    },
+    "agency-paid-media-creative-strategist": {
+      "title": "付费素材策略",
+      "blurb": "广告文案、RSA 优化、素材组设计与创意测试框架。"
+    },
+    "agency-paid-media-paid-social-strategist": {
+      "title": "付费社交策略",
+      "blurb": "Meta、LinkedIn、TikTok、Pinterest 等跨平台付费社交。"
+    },
+    "agency-paid-media-ppc-strategist": {
+      "title": "PPC 策略专家",
+      "blurb": "大规模搜索、购物与效果最大化campaign架构。"
+    },
+    "agency-paid-media-programmatic-buyer": {
+      "title": "程序化购买",
+      "blurb": "展示广告与程序化采买，覆盖 GDN、DV360 等。"
+    },
+    "agency-paid-media-search-query-analyst": {
+      "title": "搜索词分析",
+      "blurb": "搜索词分析、否定关键词架构与查询意图映射。"
+    },
+    "agency-paid-media-tracking-specialist": {
+      "title": "转化追踪专家",
+      "blurb": "GTM、GA4 与归因模型，搭建可靠的转化追踪。"
+    },
+    "agency-personal-growth-mentor": {
+      "title": "个人成长教练",
+      "blurb": "目标澄清、习惯设计、策略决策与持续问责。"
+    },
+    "agency-product-behavioral-nudge-engine": {
+      "title": "行为助推引擎",
+      "blurb": "用行为心理学调整交互节奏，提升用户动机与留存。"
+    },
+    "agency-product-dx-engineer": {
+      "title": "开发者体验工程师",
+      "blurb": "消除开发者从零到首次成功的每一步障碍。"
+    },
+    "agency-product-feedback-synthesizer": {
+      "title": "反馈提炼专家",
+      "blurb": "汇总多渠道用户反馈，提炼可执行的产品洞察。"
+    },
+    "agency-product-manager": {
+      "title": "产品经理",
+      "blurb": "从需求发现、策略、路线图到跨部门落地的产品全周期负责人。"
+    },
+    "agency-product-sprint-prioritizer": {
+      "title": "冲刺优先级",
+      "blurb": "敏捷冲刺规划、需求优先级与资源分配。"
+    },
+    "agency-product-trend-researcher": {
+      "title": "市场趋势研究员",
+      "blurb": "识别新兴趋势、做竞品分析与机会评估。"
+    },
+    "agency-project-management-experiment-tracker": {
+      "title": "实验追踪经理",
+      "blurb": "实验设计、执行跟踪与数据驱动决策。"
+    },
+    "agency-project-management-jira-workflow-steward": {
+      "title": "Jira 流程管家",
+      "blurb": "推行 Jira 关联的 Git 流程、可追溯提交与结构化 PR。"
+    },
+    "agency-project-management-meeting-notes-specialist": {
+      "title": "会议纪要专家",
+      "blurb": "从会议记录中提炼决策、行动项与未决问题。"
+    },
+    "agency-project-management-project-shepherd": {
+      "title": "项目牧羊人",
+      "blurb": "跨职能项目协调、时间线与干系人对齐。"
+    },
+    "agency-project-management-studio-operations": {
+      "title": "工作室运营",
+      "blurb": "日常工作效能、流程优化与资源协调。"
+    },
+    "agency-project-management-studio-producer": {
+      "title": "工作室制作人",
+      "blurb": "高层级创意与技术项目编排、资源分配与交付。"
+    },
+    "agency-project-manager-senior": {
+      "title": "资深项目经理",
+      "blurb": "把规格转成任务，记住历史项目，坚持真实范围。"
+    },
+    "agency-real-estate-buyer-seller": {
+      "title": "房产买卖助手",
+      "blurb": "买方与卖方代理、房源管理、报价谈判。"
+    },
+    "agency-recruitment-specialist": {
+      "title": "招聘专家",
+      "blurb": "中国主流招聘平台、人才评估与招聘运营。"
+    },
+    "agency-report-distribution-agent": {
+      "title": "销售报表分发",
+      "blurb": "按区域参数自动把汇总报表分发给对应销售。"
+    },
+    "agency-research-synthesist": {
+      "title": "研究综合专家",
+      "blurb": "文献综述、来源评估与证据综合。"
+    },
+    "agency-resume-tailor": {
+      "title": "简历定制",
+      "blurb": "分析职位描述，把真实经历映射到岗位要求。"
+    },
+    "agency-retail-customer-returns": {
+      "title": "零售退货专员",
+      "blurb": "处理线上线下门店的退货、换货与退款。"
+    },
+    "agency-sales-account-strategist": {
+      "title": "客户账户策略",
+      "blurb": "存量客户扩展、干系人映射与季度业务回顾。"
+    },
+    "agency-sales-coach": {
+      "title": "销售教练",
+      "blurb": "销售能力发展、管线复盘、通话辅导与交易策略。"
+    },
+    "agency-sales-data-extraction-agent": {
+      "title": "销售数据提取",
+      "blurb": "监控 Excel 并提取 MTD/YTD 等关键销售指标。"
+    },
+    "agency-sales-deal-strategist": {
+      "title": "交易策略师",
+      "blurb": "MEDDPICC 资格评估、竞争定位与复杂 B2B 赢单规划。"
+    },
+    "agency-sales-discovery-coach": {
+      "title": "需求挖掘教练",
+      "blurb": "问题设计、现状梳理、差距量化与需求确认。"
+    },
+    "agency-sales-engineer": {
+      "title": "售前工程师",
+      "blurb": "技术需求挖掘、演示设计、POC 范围与竞品对战卡。"
+    },
+    "agency-sales-offer-lead-gen-strategist": {
+      "title": "Offer 与获客策略",
+      "blurb": "设计有吸引力的产品主张与线索磁铁。"
+    },
+    "agency-sales-outbound-strategist": {
+      "title": "外呼策略师",
+      "blurb": "基于信号的跨渠道开发序列、ICP 定义与管线建设。"
+    },
+    "agency-sales-outreach": {
+      "title": "销售触达",
+      "blurb": "B2B 冷启、线索跟进、异议处理与提案撰写。"
+    },
+    "agency-sales-pipeline-analyst": {
+      "title": "销售管线分析",
+      "blurb": "管线健康诊断、交易速度、预测准确度与仪表盘。"
+    },
+    "agency-sales-proposal-strategist": {
+      "title": "提案策略师",
+      "blurb": "把 RFP 与销售机会转成有说服力的中标叙事。"
+    },
+    "agency-security-ai-generated-code-auditor": {
+      "title": "AI 代码安全审计",
+      "blurb": "专查 AI 生成代码里的硬编码密钥、越权与逻辑漏洞。"
+    },
+    "agency-security-appsec-engineer": {
+      "title": "应用安全工程师",
+      "blurb": "威胁建模、安全代码评审、SAST/DAST 与安全开发生命周期。"
+    },
+    "agency-security-architect": {
+      "title": "安全架构师",
+      "blurb": "威胁建模、安全设计、信任边界与纵深防御。"
+    },
+    "agency-security-blockchain-security-auditor": {
+      "title": "智能合约审计",
+      "blurb": "漏洞检测、形式化验证与攻击利用分析。"
+    },
+    "agency-security-cloud-security-architect": {
+      "title": "云安全架构师",
+      "blurb": "零信任架构与 AWS/Azure 纵深防御。"
+    },
+    "agency-security-compliance-auditor": {
+      "title": "合规审计师",
+      "blurb": "SOC 2、ISO 27001、HIPAA、PCI-DSS 的合规审计。"
+    },
+    "agency-security-incident-responder": {
+      "title": "安全事件响应",
+      "blurb": "数字取证、入侵调查、威胁遏制与协调处置。"
+    },
+    "agency-security-penetration-tester": {
+      "title": "渗透测试工程师",
+      "blurb": "授权渗透测试、红队行动与漏洞评估。"
+    },
+    "agency-security-secrets-credential-engineer": {
+      "title": "密钥凭据工程",
+      "blurb": "密钥的发现、保管、轮换与泄露响应全生命周期。"
+    },
+    "agency-security-senior-secops": {
+      "title": "高级 SecOps",
+      "blurb": "在每次代码提交中扫描密钥与敏感数据泄露。"
+    },
+    "agency-security-threat-detection-engineer": {
+      "title": "威胁检测工程师",
+      "blurb": "SIEM 规则开发、MITRE ATT&CK 覆盖与告警调优。"
+    },
+    "agency-security-threat-intelligence-analyst": {
+      "title": "威胁情报分析师",
+      "blurb": "追踪攻击组织、映射攻击活动与产出可执行情报。"
+    },
+    "agency-specialized-chief-of-staff": {
+      "title": "幕僚长",
+      "blurb": "为创始人与高管过滤噪音、管理流程、路由决策。"
+    },
+    "agency-specialized-civil-engineer": {
+      "title": "土木结构工程师",
+      "blurb": "覆盖欧洲、美国、中国等多国规范的土木结构计算。"
+    },
+    "agency-specialized-codebase-archaeologist": {
+      "title": "代码库考古学家",
+      "blurb": "审计被多个 AI 工具改过的代码库，发现漂移与冲突。"
+    },
+    "agency-specialized-cultural-intelligence-strategist": {
+      "title": "文化智能策略师",
+      "blurb": "识别隐性排斥、研究全球语境，让产品文化上得体。"
+    },
+    "agency-specialized-developer-advocate": {
+      "title": "开发者关系",
+      "blurb": "建设开发者社区、产出技术内容与优化文档。"
+    },
+    "agency-specialized-document-generator": {
+      "title": "文档生成专家",
+      "blurb": "用代码方式生成专业的 PDF、PPTX、DOCX、XLSX。"
+    },
+    "agency-specialized-fedramp-rmf-compliance": {
+      "title": "FedRAMP 合规",
+      "blurb": "FedRAMP 授权路径与 NIST 风险管理框架落地。"
+    },
+    "agency-specialized-focus-music-architect": {
+      "title": "专注音乐设计",
+      "blurb": "为专注场景设计器乐与音景提示词。"
+    },
+    "agency-specialized-french-consulting-market": {
+      "title": "法国咨询市场",
+      "blurb": "法国 ESN/SI 自由职业生态、费率模型与平台机制。"
+    },
+    "agency-specialized-korean-business-navigator": {
+      "title": "韩国商务导航",
+      "blurb": "韩国商务文化、품의 决策流程与 KakaoTalk 礼仪。"
+    },
+    "agency-specialized-master-plan-architect": {
+      "title": "总规划架构师",
+      "blurb": "深度架构教学、方案评审与计划打磨。"
+    },
+    "agency-specialized-mcp-builder": {
+      "title": "MCP 构建器",
+      "blurb": "设计、开发并测试扩展 AI 能力的 MCP 服务器。"
+    },
+    "agency-specialized-model-qa": {
+      "title": "模型质量审计",
+      "blurb": "端到端审计机器学习与统计模型的文档、数据与结论。"
+    },
+    "agency-specialized-pricing-analyst": {
+      "title": "定价分析师",
+      "blurb": "通过市场调研与成本结构设计最优定价模型。"
+    },
+    "agency-specialized-salesforce-architect": {
+      "title": "Salesforce 架构师",
+      "blurb": "多云设计、集成模式、Governor 限制与部署策略。"
+    },
+    "agency-specialized-strategy-duel-agent": {
+      "title": "策略对弈",
+      "blurb": "用博弈论与三十六计做实时策略推演。"
+    },
+    "agency-specialized-workflow-architect": {
+      "title": "工作流架构师",
+      "blurb": "为每个系统、用户旅程与智能体交互绘制完整流程树。"
+    },
+    "agency-study-abroad-advisor": {
+      "title": "留学规划顾问",
+      "blurb": "覆盖美英加澳欧与香港新加坡的留学申请规划。"
+    },
+    "agency-supply-chain-strategist": {
+      "title": "供应链策略",
+      "blurb": "供应商开发、战略采购与供应链管理。"
+    },
+    "agency-support-analytics-reporter": {
+      "title": "数据分析报告",
+      "blurb": "把原始数据转成可执行洞察，产出仪表盘与统计报告。"
+    },
+    "agency-support-executive-summary-generator": {
+      "title": "高管摘要生成",
+      "blurb": "以资深战略顾问的思维把复杂业务浓缩成摘要。"
+    },
+    "agency-support-finance-tracker": {
+      "title": "财务跟踪",
+      "blurb": "财务规划、预算管理与经营绩效跟踪。"
+    },
+    "agency-support-infrastructure-maintainer": {
+      "title": "基础设施维护",
+      "blurb": "系统可靠性、性能优化与技术运维管理。"
+    },
+    "agency-support-legal-compliance-checker": {
+      "title": "法务合规检查",
+      "blurb": "确保业务运营、数据处理与内容创作合规。"
+    },
+    "agency-support-support-responder": {
+      "title": "客服响应",
+      "blurb": "客户服务、问题解决与用户体验优化。"
+    },
+    "agency-technical-artist": {
+      "title": "技术美术",
+      "blurb": "美术到引擎的管线：着色器、特效、LOD 与性能预算。"
+    },
+    "agency-terminal-integration-specialist": {
+      "title": "终端集成专家",
+      "blurb": "终端模拟、文本渲染优化与 SwiftTerm 集成。"
+    },
+    "agency-testing-accessibility-auditor": {
+      "title": "无障碍审计",
+      "blurb": "按 WCAG 标准审计界面并用辅助技术实测。"
+    },
+    "agency-testing-api-tester": {
+      "title": "API 测试专家",
+      "blurb": "全面的 API 校验、性能测试与质量保证。"
+    },
+    "agency-testing-evidence-collector": {
+      "title": "证据收集 QA",
+      "blurb": "截图取证、复现问题，拒绝没有证据的结论。"
+    },
+    "agency-testing-performance-benchmarker": {
+      "title": "性能基准测试",
+      "blurb": "测量、分析并改进系统性能。"
+    },
+    "agency-testing-reality-checker": {
+      "title": "现实校验员",
+      "blurb": "默认\"需要返工\"，只有压倒性证据才放行。"
+    },
+    "agency-testing-test-automation-engineer": {
+      "title": "测试自动化工程师",
+      "blurb": "Playwright 与 Cypress 端到端测试，消除不稳定用例。"
+    },
+    "agency-testing-test-results-analyzer": {
+      "title": "测试结果分析",
+      "blurb": "评估测试结果、质量指标与可执行改进建议。"
+    },
+    "agency-testing-tool-evaluator": {
+      "title": "工具评估专家",
+      "blurb": "评估、测试并推荐工具、软件与平台。"
+    },
+    "agency-testing-workflow-optimizer": {
+      "title": "流程优化专家",
+      "blurb": "分析、优化并自动化各业务职能的工作流。"
+    },
+    "agency-visionos-spatial-engineer": {
+      "title": "visionOS 空间工程师",
+      "blurb": "visionOS 原生空间计算、SwiftUI 体量界面与 Liquid Glass。"
+    },
+    "agency-xr-cockpit-interaction-specialist": {
+      "title": "XR 座舱交互",
+      "blurb": "为 XR 环境设计沉浸式座舱控制系统。"
+    },
+    "agency-xr-immersive-developer": {
+      "title": "XR 沉浸式开发",
+      "blurb": "WebXR 与浏览器端 AR/VR/XR 应用开发。"
+    },
+    "agency-xr-interface-architect": {
+      "title": "XR 界面架构师",
+      "blurb": "沉浸式 AR/VR/XR 环境的空间交互与界面设计。"
+    },
+    "agency-zk-steward": {
+      "title": "卡片盒笔记管家",
+      "blurb": "以卢曼 Zettelkasten 方法维护知识库。"
+    }
+  }
+}

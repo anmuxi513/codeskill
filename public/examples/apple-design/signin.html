@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>登录页 · apple-design 效果示例</title>
+<link rel="stylesheet" href="demo.css">
+<style>
+.demo-signin{position:relative;height:100%;overflow:hidden;color:#fff;
+  background:radial-gradient(120% 80% at 18% 0%,#7b4dff 0%,#43219b 46%,#160c36 100%)}
+.demo-signin .statusbar{color:#fff}
+.si-top{position:absolute;top:62px;left:20px;right:20px;display:flex;align-items:center;justify-content:space-between;font-size:10px;color:rgba(255,255,255,.72)}
+.si-back{font-size:20px;line-height:1;color:#fff}
+.si-brand{font-weight:600;letter-spacing:.08em}
+.si-help{width:18px;height:18px;border-radius:50%;border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;font-size:9px}
+.si-hero{position:absolute;top:146px;left:50%;margin-left:-92px;width:184px;height:184px;border-radius:50%;
+  background:conic-gradient(from 210deg,#ffb86b,#ff5f9e,#8b5cff,#4fd7ff,#ffb86b);
+  box-shadow:0 0 90px rgba(150,110,255,.45),inset 0 0 60px rgba(255,255,255,.3);opacity:.92}
+.si-hero span{position:absolute;inset:0;display:grid;place-items:center;font-size:58px;color:#fff;text-shadow:0 4px 18px rgba(40,10,90,.55)}
+.si-title{position:absolute;top:346px;left:26px;margin:0;font-size:26px;line-height:1.1;letter-spacing:-.03em;font-weight:650}
+.si-sub{position:absolute;top:388px;left:26px;margin:0;font-size:11px;color:rgba(255,255,255,.52)}
+.si-form{position:absolute;top:470px;left:24px;right:24px}
+.si-field{position:relative;display:flex;align-items:center;height:30px;margin-bottom:10px;padding:0 10px;border-radius:7px;border:1.5px solid transparent;background:rgba(255,255,255,.94)}
+.si-field.err{border-color:#ff453a}
+.si-field input{width:100%;border:0;outline:0;background:transparent;font:400 10px/1.2 var(--sans);color:#1c1c1e}
+.si-field input::placeholder{color:#9a9aa2;font-size:10px}
+.si-btn{position:relative;width:100%;height:30px;margin-top:2px;border:0;border-radius:7px;background:linear-gradient(90deg,#ff8a00,#ff2d55);color:#fff;font:600 11px/30px var(--sans);letter-spacing:.02em}
+.si-btn:disabled{opacity:1}
+.si-link{display:block;margin:10px auto 0;text-align:center;font:400 9px/1.2 var(--sans);color:rgba(255,255,255,.42)}
+.si-keyboard{position:absolute;left:0;right:0;bottom:0;z-index:30;height:258px;padding:7px 4px 0;background:#d1d3da;display:grid;grid-template-rows:repeat(4,1fr);gap:5px}
+.si-krow{display:flex;justify-content:center;gap:5px}
+.si-key{flex:1 1 0;max-width:30px;height:26px;border-radius:5px;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.28);display:grid;place-items:center;font:400 8px/1 var(--sans);color:#1c1c1e}
+.si-krow.space{padding:0 34px}
+.si-krow.space .si-key{max-width:none}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <a class="crumb" href="./"><i>←</i> 全部示例</a>
+    <a class="crumb" href="../../#apple-design">apple-design</a>
+  </div>
+  <span class="kicker">效果示例 02 / 04 · 登录</span>
+  <h1>登录页</h1>
+  <p class="lede">深紫渐变背景、品牌球形标识、表单与键盘弹起后的状态。</p>
+  <div class="meta-row">
+    <span class="chip"><b>02</b> 效果示例</span>
+    <span class="chip">iOS · 手机</span>
+    <span class="chip">深色渐变</span>
+    <span class="chip">390 × 844</span>
+  </div>
+</header>
+
+<main class="stage solo">
+  <div class="phone-wrap">
+    <div class="phone" id="phone">
+      <div class="phone-screen">
+        <div class="statusbar"><span>9:41</span><span class="sys">●●● 5G ▮</span></div>
+        <div class="demo-signin">
+          <div class="si-top"><span class="si-back">‹</span><span class="si-brand">◈ ACME</span><span class="si-help">?</span></div>
+          <div class="si-hero" aria-hidden="true"><span>◈</span></div>
+          <h2 class="si-title">欢迎回来</h2>
+          <p class="si-sub">登录以继续同步你的工作区</p>
+          <div class="si-form">
+            <div class="si-field err"><input id="email" type="email" placeholder="邮箱地址" autocomplete="email"></div>
+            <div class="si-field"><input id="password" type="password" placeholder="密码" value="••••••••"></div>
+            <button class="si-btn" type="button" disabled>继续</button>
+            <a class="si-link" href="#">忘记密码？</a>
+          </div>
+          <div class="si-keyboard" aria-hidden="true">
+            <div class="si-krow"><span class="si-key">Q</span><span class="si-key">W</span><span class="si-key">E</span><span class="si-key">R</span><span class="si-key">T</span><span class="si-key">Y</span><span class="si-key">U</span><span class="si-key">I</span><span class="si-key">O</span><span class="si-key">P</span></div>
+            <div class="si-krow"><span class="si-key">A</span><span class="si-key">S</span><span class="si-key">D</span><span class="si-key">F</span><span class="si-key">G</span><span class="si-key">H</span><span class="si-key">J</span><span class="si-key">K</span><span class="si-key">L</span></div>
+            <div class="si-krow"><span class="si-key">Z</span><span class="si-key">X</span><span class="si-key">C</span><span class="si-key">V</span><span class="si-key">B</span><span class="si-key">N</span><span class="si-key">M</span></div>
+            <div class="si-krow space"><span class="si-key">空格</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="island"></div>
+      <div class="home-indicator"></div>
+    </div>
+    <p class="phone-caption">390 × 844 · iPhone 模拟</p>
+  </div>
+
+  </main>
+<script src="demo.js"></script>
+</body>
+</html>

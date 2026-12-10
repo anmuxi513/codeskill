@@ -1,0 +1,21 @@
+# 生成产物：由 build/generate.py 生成（技能全文，不单独分发）
+public/data/skills.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地配置与日志
+local.settings.json
+.env
+.env.*
+!.env.example
+*.log
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

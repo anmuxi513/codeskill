@@ -1,0 +1,14 @@
+{
+  "projectRoot": "D:\\code\\patrol-web",
+  "build": {
+    "command": "npm run build:prod",
+    "nodeOptions": "--openssl-legacy-provider --max-old-space-size=4096",
+    "outputDir": "dist",
+    "expectedApiBase": "/bvr-gate/api",
+    "forbiddenApiBase": "https://bvr-test.xiangsu.work/bvr-gate/api"
+  },
+  "package": {
+    "namePrefix": "road-admin-prod_",
+    "openFolder": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "note": "sync-from-machine.ps1 扫描的技能来源目录。~ 表示用户主目录。新增机器 / 项目时在这里追加。",
+  "global": [
+    "~/.agents/skills",
+    "~/.claude/skills"
+  ],
+  "project": [
+    "D:/code/web-ui/_local/.agents/skills",
+    "D:/code/web-ui/.claude/skills",
+    "D:/code/saas-ui/.agents/skills",
+    "D:/code/saas-ui/.claude/skills",
+    "D:/code/saas-ui/.cursor/skills",
+    "D:/code/vehicle-road-admin/.agents/skills",
+    "D:/code/maintain-saas/skills",
+    "~/.codex/skills/.system"
+  ]
+}
